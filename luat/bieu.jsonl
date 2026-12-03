@@ -1,0 +1,1483 @@
+{"id": "bieu:85#1", "text": "Máy điện và thiết bị điện và các bộ phận của chúng; máy ghi và tái tạo âm thanh, máy ghi và tái tạo hình ảnh và âm thanh truyền hình, bộ phận và phụ kiện của các loại máy trên"}
+{"id": "bieu:8501#1", "text": "Động cơ điện và máy phát điện (trừ tổ máy phát điện)"}
+{"id": "bieu:850110#1", "text": "- Động cơ có công suất không quá 37,5 W:"}
+{"id": "bieu:850110:td1#1", "text": "- - Động cơ một chiều:"}
+{"id": "bieu:8501102#1", "text": "- - - Động cơ bước:"}
+{"id": "bieu:85011021#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85011022#1", "text": "- - - - Loại khác, công suất không quá 5 W"}
+{"id": "bieu:85011029#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85011030#1", "text": "- - - Động cơ hướng trục (SEN)"}
+{"id": "bieu:8501104#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85011041#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85011049#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850110:td2#1", "text": "- - Động cơ khác, kể cả động cơ vạn năng (một chiều/xoay chiều):"}
+{"id": "bieu:8501105#1", "text": "- - - Động cơ bước:"}
+{"id": "bieu:85011051#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85011059#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85011060#1", "text": "- - - Động cơ hướng trục (SEN)"}
+{"id": "bieu:8501109#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85011091#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85011099#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850120#1", "text": "- Động cơ vạn năng một chiều/xoay chiều có công suất trên 37,5 W:"}
+{"id": "bieu:8501201#1", "text": "- - Công suất không quá 1 kW:"}
+{"id": "bieu:85012012#1", "text": "- - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85012019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8501202#1", "text": "- - Công suất trên 1 kW:"}
+{"id": "bieu:85012021#1", "text": "- - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85012029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85013#1", "text": "- Động cơ một chiều khác; máy phát điện một chiều, trừ máy phát quang điện:"}
+{"id": "bieu:850131#1", "text": "- - Công suất không quá 750 W:"}
+{"id": "bieu:85013130#1", "text": "- - - Động cơ loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85013160#1", "text": "- - - Động cơ dùng cho xe của Chương 87"}
+{"id": "bieu:85013170#1", "text": "- - - Động cơ khác"}
+{"id": "bieu:85013180#1", "text": "- - - Máy phát điện"}
+{"id": "bieu:850132#1", "text": "- - Công suất trên 750 W nhưng không quá 75 kW:"}
+{"id": "bieu:8501322#1", "text": "- - - Công suất trên 750 W nhưng không quá 37,5 kW:"}
+{"id": "bieu:85013221#1", "text": "- - - - Động cơ loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85013224#1", "text": "- - - - Động cơ dùng cho xe của Chương 87"}
+{"id": "bieu:85013225#1", "text": "- - - - Động cơ khác"}
+{"id": "bieu:85013226#1", "text": "- - - - Máy phát điện"}
+{"id": "bieu:8501323#1", "text": "- - - Công suất trên 37,5 kW nhưng không quá 75 kW:"}
+{"id": "bieu:85013231#1", "text": "- - - - Động cơ loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18 hoặc 84.50"}
+{"id": "bieu:85013232#1", "text": "- - - - Động cơ khác"}
+{"id": "bieu:85013233#1", "text": "- - - - Máy phát điện"}
+{"id": "bieu:850133#1", "text": "- - Công suất trên 75 kW nhưng không quá 375 kW:"}
+{"id": "bieu:85013310#1", "text": "- - - Loại dùng cho xe của Chương 87"}
+{"id": "bieu:85013390#1", "text": "- - - Loại khác"}
+{"id": "bieu:850134#1", "text": "- - Công suất trên 375 kW"}
+{"id": "bieu:85013400#1", "text": "- - Công suất trên 375 kW"}
+{"id": "bieu:850140#1", "text": "- Động cơ xoay chiều khác, một pha:"}
+{"id": "bieu:8501401#1", "text": "- - Công suất không quá 1 kW:"}
+{"id": "bieu:85014011#1", "text": "- - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85014019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8501402#1", "text": "- - Công suất trên 1 kW:"}
+{"id": "bieu:85014021#1", "text": "- - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85014029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85015#1", "text": "- Động cơ xoay chiều khác, đa pha:"}
+{"id": "bieu:850151#1", "text": "- - Công suất không quá 750 W:"}
+{"id": "bieu:85015111#1", "text": "- - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85015119#1", "text": "- - - Loại khác"}
+{"id": "bieu:850152#1", "text": "- - Công suất trên 750 W nhưng không quá 75 kW:"}
+{"id": "bieu:8501521#1", "text": "- - - Công suất không quá 1 kW:"}
+{"id": "bieu:85015211#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85015212#1", "text": "- - - - Loại dùng cho xe của Chương 87"}
+{"id": "bieu:85015219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8501522#1", "text": "- - - Công suất trên 1 kW nhưng không quá 37,5 kW:"}
+{"id": "bieu:85015221#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18, 84.50, 85.09 hoặc 85.16"}
+{"id": "bieu:85015222#1", "text": "- - - - Loại dùng cho xe của Chương 87"}
+{"id": "bieu:85015229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8501523#1", "text": "- - - Công suất trên 37,5 kW nhưng không quá 75 kW:"}
+{"id": "bieu:85015231#1", "text": "- - - - Loại dùng cho hàng hóa thuộc nhóm 84.15, 84.18 hoặc 84.50"}
+{"id": "bieu:85015232#1", "text": "- - - - Loại dùng cho xe của Chương 87"}
+{"id": "bieu:85015239#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850153#1", "text": "- - Công suất trên 75 kW:"}
+{"id": "bieu:85015310#1", "text": "- - - Loại dùng cho xe của Chương 87"}
+{"id": "bieu:85015390#1", "text": "- - - Loại khác"}
+{"id": "bieu:85016#1", "text": "- Máy phát điện xoay chiều (máy dao điện), trừ máy phát quang điện:"}
+{"id": "bieu:850161#1", "text": "- - Công suất không quá 75 kVA:"}
+{"id": "bieu:85016110#1", "text": "- - - Công suất không quá 12,5 kVA"}
+{"id": "bieu:85016120#1", "text": "- - - Công suất trên 12,5 kVA"}
+{"id": "bieu:850162#1", "text": "- - Công suất trên 75 kVA nhưng không quá 375 kVA:"}
+{"id": "bieu:85016210#1", "text": "- - - Công suất trên 75 kVA nhưng không quá 150 kVA"}
+{"id": "bieu:85016220#1", "text": "- - - Công suất trên 150 kVA nhưng không quá 375 kVA"}
+{"id": "bieu:850163#1", "text": "- - Công suất trên 375 kVA nhưng không quá 750 kVA"}
+{"id": "bieu:85016300#1", "text": "- - Công suất trên 375 kVA nhưng không quá 750 kVA"}
+{"id": "bieu:850164#1", "text": "- - Công suất trên 750 kVA"}
+{"id": "bieu:85016400#1", "text": "- - Công suất trên 750 kVA"}
+{"id": "bieu:85017#1", "text": "- Máy phát quang điện một chiều:"}
+{"id": "bieu:850171#1", "text": "- - Công suất không quá 50 W"}
+{"id": "bieu:85017100#1", "text": "- - Công suất không quá 50 W"}
+{"id": "bieu:850172#1", "text": "- - Công suất trên 50 W:"}
+{"id": "bieu:85017210#1", "text": "- - - Công suất không quá 750 W"}
+{"id": "bieu:85017220#1", "text": "- - - Công suất trên 750 W nhưng không quá 37,5 kW"}
+{"id": "bieu:85017230#1", "text": "- - - Công suất trên 37,5 kW nhưng không quá 75 kW"}
+{"id": "bieu:85017240#1", "text": "- - - Công suất trên 75 kW"}
+{"id": "bieu:850180#1", "text": "- Máy phát quang điện xoay chiều:"}
+{"id": "bieu:85018010#1", "text": "- - Công suất không quá 75 kVA"}
+{"id": "bieu:85018020#1", "text": "- - Công suất trên 75 kVA nhưng không quá 375 kVA"}
+{"id": "bieu:85018030#1", "text": "- - Công suất trên 375 kVA nhưng không quá 750 kVA"}
+{"id": "bieu:85018040#1", "text": "- - Công suất trên 750 kVA"}
+{"id": "bieu:8502#1", "text": "Tổ máy phát điện và máy biến đổi điện quay"}
+{"id": "bieu:85021#1", "text": "- Tổ máy phát điện với động cơ đốt trong kiểu piston cháy do nén (động cơ diesel hoặc bán diesel):"}
+{"id": "bieu:850211#1", "text": "- - Công suất không quá 75 kVA"}
+{"id": "bieu:85021100#1", "text": "- - Công suất không quá 75 kVA"}
+{"id": "bieu:850212#1", "text": "- - Công suất trên 75 kVA nhưng không quá 375 kVA:"}
+{"id": "bieu:85021210#1", "text": "- - - Công suất trên 75 kVA nhưng không quá 125 kVA"}
+{"id": "bieu:85021220#1", "text": "- - - Công suất trên 125 kVA nhưng không quá 375 kVA"}
+{"id": "bieu:850213#1", "text": "- - Công suất trên 375 kVA:"}
+{"id": "bieu:85021320#1", "text": "- - - Công suất từ 12.500 kVA trở lên"}
+{"id": "bieu:85021390#1", "text": "- - - Loại khác"}
+{"id": "bieu:850220#1", "text": "- Tổ máy phát điện với động cơ đốt trong kiểu piston đốt cháy bằng tia lửa điện:"}
+{"id": "bieu:85022010#1", "text": "- - Công suất không quá 75 kVA"}
+{"id": "bieu:85022020#1", "text": "- - Công suất trên 75 kVA nhưng không quá 100 kVA"}
+{"id": "bieu:85022030#1", "text": "- - Công suất trên 100 kVA nhưng không quá 10.000 kVA"}
+{"id": "bieu:8502204#1", "text": "- - Công suất trên 10.000 kVA:"}
+{"id": "bieu:85022042#1", "text": "- - - Công suất từ 12.500 kVA trở lên"}
+{"id": "bieu:85022049#1", "text": "- - - Loại khác"}
+{"id": "bieu:85023#1", "text": "- Tổ máy phát điện khác:"}
+{"id": "bieu:850231#1", "text": "- - Chạy bằng sức gió:"}
+{"id": "bieu:85023110#1", "text": "- - - Công suất không quá 10.000 kVA"}
+{"id": "bieu:85023120#1", "text": "- - - Công suất trên 10.000 kVA"}
+{"id": "bieu:850239#1", "text": "- - Loại khác:"}
+{"id": "bieu:85023910#1", "text": "- - - Công suất không quá 10 kVA"}
+{"id": "bieu:85023920#1", "text": "- - - Công suất trên 10 kVA nhưng không quá 10.000 kVA"}
+{"id": "bieu:8502393#1", "text": "- - - Công suất trên 10.000 kVA:"}
+{"id": "bieu:85023932#1", "text": "- - - - Công suất từ 12.500 kVA trở lên"}
+{"id": "bieu:85023939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850240#1", "text": "- Máy biến đổi điện quay"}
+{"id": "bieu:85024000#1", "text": "- Máy biến đổi điện quay"}
+{"id": "bieu:8503#1", "text": "Các bộ phận chỉ dùng hoặc chủ yếu dùng cho các loại máy thuộc nhóm 85.01 hoặc 85.02"}
+{"id": "bieu:850300#1", "text": "Các bộ phận chỉ dùng hoặc chủ yếu dùng cho các loại máy thuộc nhóm 85.01 hoặc 85.02"}
+{"id": "bieu:85030020#1", "text": "- Bộ phận của máy phát điện (kể cả tổ máy phát điện) thuộc nhóm 85.01 hoặc 85.02, công suất từ 12.500 kVA trở lên"}
+{"id": "bieu:85030090#1", "text": "- Loại khác"}
+{"id": "bieu:8504#1", "text": "Máy biến điện (máy biến áp và máy biến dòng), máy biến đổi điện tĩnh (ví dụ, bộ chỉnh lưu) và cuộn cảm"}
+{"id": "bieu:850410#1", "text": "- Chấn lưu dùng cho đèn phóng hoặc ống phóng"}
+{"id": "bieu:85041000#1", "text": "- Chấn lưu dùng cho đèn phóng hoặc ống phóng"}
+{"id": "bieu:85042#1", "text": "- Máy biến điện sử dụng điện môi lỏng:"}
+{"id": "bieu:850421#1", "text": "- - Có công suất danh định không quá 650 kVA:"}
+{"id": "bieu:8504211#1", "text": "- - - Máy ổn áp từng nấc (biến áp tự ngẫu); máy biến đổi đo lường (1) có công suất danh định không quá 5 kVA:"}
+{"id": "bieu:85042111#1", "text": "- - - - Máy biến đổi đo lường (1) loại công suất danh định không quá 1 kVA và đầu điện áp cao từ 110 kV trở lên (SEN)"}
+{"id": "bieu:85042119#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:8504219#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85042192#1", "text": "- - - - Có công suất danh định trên 10 kVA và đầu điện áp cao từ 110 kV trở lên (SEN)"}
+{"id": "bieu:85042193#1", "text": "- - - - Có công suất danh định trên 10 kVA và đầu điện áp cao từ 66 kV trở lên, nhưng dưới 110 kV (SEN)"}
+{"id": "bieu:85042199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850422#1", "text": "- - Có công suất danh định trên 650 kVA nhưng không quá 10.000 kVA:"}
+{"id": "bieu:8504221#1", "text": "- - - Máy ổn áp từng nấc (biến áp tự ngẫu):"}
+{"id": "bieu:85042211#1", "text": "- - - - Đầu điện áp cao từ 66 kV trở lên (SEN)"}
+{"id": "bieu:85042219#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:8504229#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85042292#1", "text": "- - - - Đầu điện áp cao từ 110 kV trở lên (SEN)"}
+{"id": "bieu:85042293#1", "text": "- - - - Đầu điện áp cao từ 66 kV trở lên, nhưng dưới 110 kV (SEN)"}
+{"id": "bieu:85042299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850423#1", "text": "- - Có công suất danh định trên 10.000 kVA:"}
+{"id": "bieu:85042310#1", "text": "- - - Có công suất danh định không quá 15.000 kVA"}
+{"id": "bieu:8504232#1", "text": "- - - Có công suất danh định trên 15.000 kVA:"}
+{"id": "bieu:85042321#1", "text": "- - - - Không quá 20.000 kVA"}
+{"id": "bieu:85042322#1", "text": "- - - - Trên 20.000 kVA nhưng không quá 30.000 kVA"}
+{"id": "bieu:85042329#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85043#1", "text": "- Máy biến điện khác:"}
+{"id": "bieu:850431#1", "text": "- - Có công suất danh định không quá 1 kVA:"}
+{"id": "bieu:8504311#1", "text": "- - - Máy biến áp đo lường:"}
+{"id": "bieu:85043111#1", "text": "- - - - Điện áp từ 110 kV trở lên"}
+{"id": "bieu:85043112#1", "text": "- - - - Điện áp từ 66 kV trở lên, nhưng dưới 110 kV"}
+{"id": "bieu:85043113#1", "text": "- - - - Điện áp từ 1 kV trở lên, nhưng dưới 66 kV"}
+{"id": "bieu:85043119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8504312#1", "text": "- - - Máy biến dòng đo lường:"}
+{"id": "bieu:8504312:td1#1", "text": "- - - - Dùng cho đường dây có điện áp từ 110 kV trở lên:"}
+{"id": "bieu:85043121#1", "text": "- - - - - Máy biến dòng dạng vòng dùng cho đường dây có điện áp không quá 220 kV (SEN)"}
+{"id": "bieu:85043122#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:85043123#1", "text": "- - - - Điện áp từ 66 kV trở lên, nhưng dưới 110 kV"}
+{"id": "bieu:85043124#1", "text": "- - - - Điện áp từ 1 kV trở lên, nhưng dưới 66 kV"}
+{"id": "bieu:85043129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85043130#1", "text": "- - - Máy biến áp quét về (biến áp tần số quét ngược) (SEN)"}
+{"id": "bieu:85043140#1", "text": "- - - Máy biến điện trung tần"}
+{"id": "bieu:8504319#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85043191#1", "text": "- - - - Sử dụng cho đồ chơi, mô hình thu nhỏ hoặc các mô hình giải trí tương tự"}
+{"id": "bieu:85043192#1", "text": "- - - - Biến áp thích ứng khác (SEN)"}
+{"id": "bieu:85043193#1", "text": "- - - - Máy biến áp tăng/giảm từng nấc (Step up/down transformers); máy điều chỉnh điện áp trượt (slide regulators) (SEN)"}
+{"id": "bieu:85043199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850432#1", "text": "- - Công suất danh định trên 1 kVA nhưng không quá 16 kVA:"}
+{"id": "bieu:8504321#1", "text": "- - - Máy biến đổi đo lường(1) (biến áp và biến dòng) loại công suất danh định không quá 5 kVA:"}
+{"id": "bieu:85043211#1", "text": "- - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85043220#1", "text": "- - - Loại khác, sử dụng cho đồ chơi, mô hình thu nhỏ hoặc các mô hình giải trí tương tự"}
+{"id": "bieu:85043230#1", "text": "- - - Loại khác, tần số tối thiểu 3 MHz"}
+{"id": "bieu:8504324#1", "text": "- - - Loại khác, có công suất danh định không quá 10 kVA:"}
+{"id": "bieu:85043241#1", "text": "- - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043249#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8504325#1", "text": "- - - Loại khác, có công suất danh định trên 10 kVA:"}
+{"id": "bieu:85043251#1", "text": "- - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043259#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850433#1", "text": "- - Có công suất danh định trên 16 kVA nhưng không quá 500 kVA:"}
+{"id": "bieu:8504331#1", "text": "- - - Có đầu điện áp cao từ 66 kV trở lên:"}
+{"id": "bieu:85043311#1", "text": "- - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043319#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:8504339#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85043391#1", "text": "- - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043399#1", "text": "- - - - Loại khác"}
+{"id": "bieu:850434#1", "text": "- - Có công suất danh định trên 500 kVA:"}
+{"id": "bieu:8504341#1", "text": "- - - Có công suất danh định không quá 15.000 kVA:"}
+{"id": "bieu:8504341:td1#1", "text": "- - - - Có công suất danh định trên 10.000 kVA và đầu điện áp cao từ 66 kV trở lên:"}
+{"id": "bieu:85043411#1", "text": "- - - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043412#1", "text": "- - - - - Máy biến áp loại khô phòng nổ (SEN)"}
+{"id": "bieu:85043413#1", "text": "- - - - - Loại khác (SEN)"}
+{"id": "bieu:8504341:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85043414#1", "text": "- - - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043415#1", "text": "- - - - - Máy biến áp loại khô phòng nổ"}
+{"id": "bieu:85043419#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8504342#1", "text": "- - - Có công suất danh định trên 15.000 kVA:"}
+{"id": "bieu:8504342:td1#1", "text": "- - - - Có đầu điện áp cao từ 66 kV trở lên:"}
+{"id": "bieu:85043422#1", "text": "- - - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043423#1", "text": "- - - - - Máy biến áp loại khô phòng nổ (SEN)"}
+{"id": "bieu:85043424#1", "text": "- - - - - Loại khác (SEN)"}
+{"id": "bieu:8504342:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85043425#1", "text": "- - - - - Biến áp thích ứng (SEN)"}
+{"id": "bieu:85043426#1", "text": "- - - - - Máy biến áp loại khô phòng nổ"}
+{"id": "bieu:85043429#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:850440#1", "text": "- Máy biến đổi tĩnh điện:"}
+{"id": "bieu:8504401#1", "text": "- - Dùng cho các máy xử lý dữ liệu tự động và các khối chức năng của chúng, và thiết bị viễn thông:"}
+{"id": "bieu:85044011#1", "text": "- - - Bộ nguồn cấp điện liên tục (UPS) (SEN)"}
+{"id": "bieu:85044019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85044020#1", "text": "- - Máy nạp ắc qui, pin có công suất danh định trên 100 kVA"}
+{"id": "bieu:85044030#1", "text": "- - Bộ chỉnh lưu khác"}
+{"id": "bieu:85044040#1", "text": "- - Bộ nghịch lưu"}
+{"id": "bieu:85044090#1", "text": "- - Loại khác"}
+{"id": "bieu:850450#1", "text": "- Cuộn cảm khác:"}
+{"id": "bieu:85045010#1", "text": "- - Cuộn cảm dùng cho bộ nguồn cấp điện của các thiết bị xử lý dữ liệu tự động và các khối chức năng của chúng, và thiết bị viễn thông"}
+{"id": "bieu:85045020#1", "text": "- - Cuộn cảm cố định kiểu con chip (SEN)"}
+{"id": "bieu:8504509#1", "text": "- - Loại khác:"}
+{"id": "bieu:85045093#1", "text": "- - - Có công suất danh định không quá 2.500 kVA"}
+{"id": "bieu:85045094#1", "text": "- - - Có công suất danh định trên 2.500 kVA nhưng không quá 10.000 kVA"}
+{"id": "bieu:85045095#1", "text": "- - - Có công suất danh định trên 10.000 kVA"}
+{"id": "bieu:850490#1", "text": "- Bộ phận:"}
+{"id": "bieu:85049010#1", "text": "- - Của hàng hóa thuộc phân nhóm 8504.10"}
+{"id": "bieu:85049020#1", "text": "- - Mạch in đã lắp ráp dùng cho hàng hóa thuộc phân nhóm 8504.40.11, 8504.40.19 hoặc 8504.50.10"}
+{"id": "bieu:8504903#1", "text": "- - Dùng cho máy biến điện có công suất không quá 10.000 kVA:"}
+{"id": "bieu:85049031#1", "text": "- - - Tấm, cụm tấm tản nhiệt; ống tản nhiệt đã lắp ráp thành dạng tấm phẳng, cụm tấm dùng cho biến áp phân phối và biến áp nguồn"}
+{"id": "bieu:85049039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8504904#1", "text": "- - Dùng cho máy biến điện có công suất trên 10.000 kVA:"}
+{"id": "bieu:85049041#1", "text": "- - - Tấm, cụm tấm tản nhiệt; ống tản nhiệt đã lắp ráp thành dạng tấm phẳng, cụm tấm dùng cho biến áp phân phối và biến áp nguồn"}
+{"id": "bieu:85049049#1", "text": "- - - Loại khác"}
+{"id": "bieu:85049090#1", "text": "- - Loại khác"}
+{"id": "bieu:8505#1", "text": "Nam châm điện; nam châm vĩnh cửu và các mặt hàng được dùng làm nam châm vĩnh cửu sau khi từ hóa; bàn cặp, giá kẹp và các dụng cụ để giữ tương tự, hoạt động bằng nam châm điện hoặc nam châm vĩnh cửu; các khớp nối, ly hợp và phanh hoạt động bằng điện từ; đầu nâng hoạt động bằng điện từ"}
+{"id": "bieu:85051#1", "text": "- Nam châm vĩnh cửu và các mặt hàng được dùng làm nam châm vĩnh cửu sau khi từ hóa:"}
+{"id": "bieu:850511#1", "text": "- - Bằng kim loại"}
+{"id": "bieu:85051100#1", "text": "- - Bằng kim loại"}
+{"id": "bieu:850519#1", "text": "- - Loại khác"}
+{"id": "bieu:85051900#1", "text": "- - Loại khác"}
+{"id": "bieu:850520#1", "text": "- Các khớp nối, ly hợp và phanh hoạt động bằng điện từ"}
+{"id": "bieu:85052000#1", "text": "- Các khớp nối, ly hợp và phanh hoạt động bằng điện từ"}
+{"id": "bieu:850590#1", "text": "- Loại khác, kể cả các bộ phận:"}
+{"id": "bieu:85059010#1", "text": "- - Nam châm điện chỉ dùng hoặc chủ yếu dùng cho thiết bị chụp cộng hưởng từ, trừ nam châm điện thuộc nhóm 90.18"}
+{"id": "bieu:85059020#1", "text": "- - Đầu nâng điện từ"}
+{"id": "bieu:85059090#1", "text": "- - Loại khác"}
+{"id": "bieu:8506#1", "text": "Pin và bộ pin"}
+{"id": "bieu:850610#1", "text": "- Bằng dioxit mangan:"}
+{"id": "bieu:8506101#1", "text": "- - Có thể tích bên ngoài không quá 300 cm3:"}
+{"id": "bieu:85061011#1", "text": "- - - Bằng kẽm-cacbon"}
+{"id": "bieu:85061012#1", "text": "- - - Bằng kiềm"}
+{"id": "bieu:85061019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8506109#1", "text": "- - Loại khác:"}
+{"id": "bieu:85061091#1", "text": "- - - Bằng kẽm-cacbon"}
+{"id": "bieu:85061099#1", "text": "- - - Loại khác"}
+{"id": "bieu:850630#1", "text": "- Bằng oxit thủy ngân"}
+{"id": "bieu:85063000#1", "text": "- Bằng oxit thủy ngân"}
+{"id": "bieu:850640#1", "text": "- Bằng oxit bạc"}
+{"id": "bieu:85064000#1", "text": "- Bằng oxit bạc"}
+{"id": "bieu:850650#1", "text": "- Bằng liti"}
+{"id": "bieu:85065000#1", "text": "- Bằng liti"}
+{"id": "bieu:850660#1", "text": "- Bằng kẽm-khí:"}
+{"id": "bieu:85066010#1", "text": "- - Có thể tích ngoài không quá 300 cm3"}
+{"id": "bieu:85066090#1", "text": "- - Loại khác"}
+{"id": "bieu:850680#1", "text": "- Pin và bộ pin khác:"}
+{"id": "bieu:85068030#1", "text": "- - Có thể tích ngoài không quá 300 cm3"}
+{"id": "bieu:85068090#1", "text": "- - Loại khác"}
+{"id": "bieu:850690#1", "text": "- Bộ phận"}
+{"id": "bieu:85069000#1", "text": "- Bộ phận"}
+{"id": "bieu:8507#1", "text": "Ắc qui điện, kể cả tấm vách ngăn của nó, có hoặc không ở dạng hình chữ nhật (kể cả hình vuông)"}
+{"id": "bieu:850710#1", "text": "- Bằng axit - chì, loại dùng để khởi động động cơ piston:"}
+{"id": "bieu:85071010#1", "text": "- - Dùng cho máy bay"}
+{"id": "bieu:8507109#1", "text": "- - Loại khác:"}
+{"id": "bieu:8507109:td1#1", "text": "- - - Điện áp danh định 6 V hoặc 12 V, có dung lượng phóng điện không quá 200 Ah:"}
+{"id": "bieu:85071092#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) không quá 13 cm"}
+{"id": "bieu:85071095#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 13 cm nhưng không quá 23 cm"}
+{"id": "bieu:85071096#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 23 cm"}
+{"id": "bieu:8507109:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85071097#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) không quá 13 cm"}
+{"id": "bieu:85071098#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 13 cm nhưng không quá 23 cm"}
+{"id": "bieu:85071099#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 23 cm"}
+{"id": "bieu:850720#1", "text": "- Ắc qui axit - chì khác:"}
+{"id": "bieu:85072010#1", "text": "- - Dùng cho máy bay"}
+{"id": "bieu:8507209#1", "text": "- - Loại khác:"}
+{"id": "bieu:8507209:td1#1", "text": "- - - Điện áp danh định 6 V hoặc 12 V, có dung lượng phóng điện không quá 200 Ah:"}
+{"id": "bieu:85072094#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) không quá 13 cm"}
+{"id": "bieu:85072095#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 13 cm nhưng không quá 23 cm"}
+{"id": "bieu:85072096#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 23 cm"}
+{"id": "bieu:8507209:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85072097#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) không quá 13 cm"}
+{"id": "bieu:85072098#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 13 cm nhưng không quá 23 cm"}
+{"id": "bieu:85072099#1", "text": "- - - - Chiều cao (không bao gồm đầu cực và tay cầm) trên 23 cm"}
+{"id": "bieu:850730#1", "text": "- Bằng niken-cađimi:"}
+{"id": "bieu:85073010#1", "text": "- - Dùng cho máy bay"}
+{"id": "bieu:85073090#1", "text": "- - Loại khác"}
+{"id": "bieu:850750#1", "text": "- Bằng niken - hydrua kim loại:"}
+{"id": "bieu:85075010#1", "text": "- - Dùng cho máy bay"}
+{"id": "bieu:85075020#1", "text": "- - Dùng cho xe thuộc Chương 87"}
+{"id": "bieu:85075090#1", "text": "- - Loại khác"}
+{"id": "bieu:850760#1", "text": "- Bằng ion liti:"}
+{"id": "bieu:8507603#1", "text": "- - Bộ pin (battery pack):"}
+{"id": "bieu:85076031#1", "text": "- - - Loại dùng cho máy tính xách tay kể cả loại notebook và subnotebook"}
+{"id": "bieu:85076032#1", "text": "- - - Dùng cho máy bay"}
+{"id": "bieu:85076033#1", "text": "- - - Dùng cho xe thuộc Chương 87"}
+{"id": "bieu:85076039#1", "text": "- - - Loại khác"}
+{"id": "bieu:85076090#1", "text": "- - Loại khác"}
+{"id": "bieu:850780#1", "text": "- Ắc qui khác:"}
+{"id": "bieu:8507801#1", "text": "- - Dùng cho máy bay:"}
+{"id": "bieu:85078011#1", "text": "- - - Bằng sắt-niken"}
+{"id": "bieu:85078019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85078020#1", "text": "- - Loại dùng cho máy tính xách tay kể cả loại notebook và subnotebook"}
+{"id": "bieu:8507809#1", "text": "- - Loại khác:"}
+{"id": "bieu:85078091#1", "text": "- - - Bằng sắt-niken"}
+{"id": "bieu:85078099#1", "text": "- - - Loại khác"}
+{"id": "bieu:850790#1", "text": "- Bộ phận:"}
+{"id": "bieu:8507901#1", "text": "- - Các bản cực:"}
+{"id": "bieu:85079011#1", "text": "- - - Của hàng hóa thuộc phân nhóm 8507.10.92, 8507.10.95, 8507.10.96, 8507.10.97, 8507.10.98 hoặc 8507.10.99"}
+{"id": "bieu:85079012#1", "text": "- - - Dùng cho máy bay"}
+{"id": "bieu:85079019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8507909#1", "text": "- - Loại khác:"}
+{"id": "bieu:85079091#1", "text": "- - - Dùng cho máy bay"}
+{"id": "bieu:85079092#1", "text": "- - - Vách ngăn ắc qui, sẵn sàng để sử dụng, làm từ mọi vật liệu trừ poly(vinyl clorua)"}
+{"id": "bieu:85079093#1", "text": "- - - Loại khác, của hàng hóa thuộc phân nhóm 8507.10.92, 8507.10.95, 8507.10.96, 8507.10.97, 8507.10.98 hoặc 8507.10.99"}
+{"id": "bieu:85079099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8508#1", "text": "Máy hút bụi"}
+{"id": "bieu:85081#1", "text": "- Có động cơ điện gắn liền:"}
+{"id": "bieu:850811#1", "text": "- - Công suất không quá 1.500 W và có túi hứng bụi hoặc đồ chứa khác với sức chứa không quá 20 lít"}
+{"id": "bieu:85081100#1", "text": "- - Công suất không quá 1.500 W và có túi hứng bụi hoặc đồ chứa khác với sức chứa không quá 20 lít"}
+{"id": "bieu:850819#1", "text": "- - Loại khác:"}
+{"id": "bieu:85081910#1", "text": "- - - Loại phù hợp dùng cho mục đích gia dụng"}
+{"id": "bieu:85081990#1", "text": "- - - Loại khác"}
+{"id": "bieu:850860#1", "text": "- Máy hút bụi khác"}
+{"id": "bieu:85086000#1", "text": "- Máy hút bụi khác"}
+{"id": "bieu:850870#1", "text": "- Bộ phận:"}
+{"id": "bieu:85087010#1", "text": "- - Của máy hút bụi thuộc phân nhóm 8508.11.00 hoặc 8508.19.10"}
+{"id": "bieu:85087090#1", "text": "- - Loại khác"}
+{"id": "bieu:8509#1", "text": "Thiết bị cơ điện gia dụng có động cơ điện gắn liền, trừ máy hút bụi của nhóm 85.08"}
+{"id": "bieu:850940#1", "text": "- Máy nghiền và trộn thức ăn; máy ép quả hoặc rau"}
+{"id": "bieu:85094000#1", "text": "- Máy nghiền và trộn thức ăn; máy ép quả hoặc rau"}
+{"id": "bieu:850980#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:85098010#1", "text": "- - Máy đánh bóng sàn nhà"}
+{"id": "bieu:85098020#1", "text": "- - Thiết bị tiêu hủy chất thải nhà bếp"}
+{"id": "bieu:85098090#1", "text": "- - Loại khác"}
+{"id": "bieu:850990#1", "text": "- Bộ phận:"}
+{"id": "bieu:85099010#1", "text": "- - Của hàng hóa thuộc phân nhóm 8509.80.10"}
+{"id": "bieu:85099090#1", "text": "- - Loại khác"}
+{"id": "bieu:8510#1", "text": "Máy cạo, tông đơ và các dụng cụ loại bỏ râu, lông, tóc, có động cơ điện gắn liền"}
+{"id": "bieu:851010#1", "text": "- Máy cạo"}
+{"id": "bieu:85101000#1", "text": "- Máy cạo"}
+{"id": "bieu:851020#1", "text": "- Tông đơ"}
+{"id": "bieu:85102000#1", "text": "- Tông đơ"}
+{"id": "bieu:851030#1", "text": "- Dụng cụ loại bỏ râu, lông, tóc"}
+{"id": "bieu:85103000#1", "text": "- Dụng cụ loại bỏ râu, lông, tóc"}
+{"id": "bieu:851090#1", "text": "- Bộ phận"}
+{"id": "bieu:85109000#1", "text": "- Bộ phận"}
+{"id": "bieu:8511#1", "text": "Thiết bị đánh lửa hoặc khởi động bằng điện loại dùng cho động cơ đốt trong đốt cháy bằng tia lửa điện hoặc cháy do nén (ví dụ, magneto đánh lửa, dynamo magneto, cuộn dây đánh lửa, bugi đánh lửa và bugi sấy, động cơ khởi động); máy phát điện (ví dụ, dynamo, alternator) và thiết bị ngắt mạch loại được sử dụng cùng các động cơ nêu trên"}
+{"id": "bieu:851110#1", "text": "- Bugi đánh lửa:"}
+{"id": "bieu:85111010#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:85111020#1", "text": "- - Sử dụng cho động cơ ô tô"}
+{"id": "bieu:85111090#1", "text": "- - Loại khác"}
+{"id": "bieu:851120#1", "text": "- Magneto đánh lửa; dynamo mangneto; bánh đà từ tính:"}
+{"id": "bieu:85112010#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:8511202#1", "text": "- - Sử dụng cho động cơ ô tô:"}
+{"id": "bieu:85112021#1", "text": "- - - Loại chưa được lắp ráp"}
+{"id": "bieu:85112029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8511209#1", "text": "- - Loại khác:"}
+{"id": "bieu:85112091#1", "text": "- - - Loại chưa được lắp ráp"}
+{"id": "bieu:85112099#1", "text": "- - - Loại khác"}
+{"id": "bieu:851130#1", "text": "- Bộ phân phối điện; cuộn dây đánh lửa:"}
+{"id": "bieu:85113030#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:8511304#1", "text": "- - Sử dụng cho động cơ ô tô:"}
+{"id": "bieu:85113041#1", "text": "- - - Loại chưa được lắp ráp"}
+{"id": "bieu:85113049#1", "text": "- - - Loại khác"}
+{"id": "bieu:8511309#1", "text": "- - Loại khác:"}
+{"id": "bieu:85113091#1", "text": "- - - Loại chưa được lắp ráp"}
+{"id": "bieu:85113099#1", "text": "- - - Loại khác"}
+{"id": "bieu:851140#1", "text": "- Động cơ khởi động và máy tổ hợp hai tính năng khởi động và phát điện:"}
+{"id": "bieu:85114010#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:8511402#1", "text": "- - Động cơ khởi động khác chưa lắp ráp:"}
+{"id": "bieu:85114021#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.05"}
+{"id": "bieu:85114029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8511403#1", "text": "- - Động cơ khởi động đã lắp ráp sử dụng cho động cơ của xe thuộc các nhóm từ 87.01 đến 87.05:"}
+{"id": "bieu:85114031#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.01"}
+{"id": "bieu:85114032#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.02, 87.03 hoặc 87.04"}
+{"id": "bieu:85114033#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.05"}
+{"id": "bieu:8511409#1", "text": "- - Loại khác:"}
+{"id": "bieu:85114091#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.05"}
+{"id": "bieu:85114099#1", "text": "- - - Loại khác"}
+{"id": "bieu:851150#1", "text": "- Máy phát điện khác:"}
+{"id": "bieu:85115010#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:8511502#1", "text": "- - Máy phát điện xoay chiều khác chưa lắp ráp:"}
+{"id": "bieu:85115021#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.05"}
+{"id": "bieu:85115029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8511503#1", "text": "- - Máy phát điện xoay chiều đã lắp ráp dùng cho động cơ của xe thuộc các nhóm từ 87.01 đến 87.05:"}
+{"id": "bieu:85115031#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.01"}
+{"id": "bieu:85115032#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.02, 87.03 hoặc 87.04"}
+{"id": "bieu:85115033#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.05"}
+{"id": "bieu:8511509#1", "text": "- - Loại khác:"}
+{"id": "bieu:85115091#1", "text": "- - - Sử dụng cho động cơ của xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.05"}
+{"id": "bieu:85115099#1", "text": "- - - Loại khác"}
+{"id": "bieu:851180#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:85118010#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:85118020#1", "text": "- - Sử dụng cho động cơ ô tô"}
+{"id": "bieu:85118090#1", "text": "- - Loại khác"}
+{"id": "bieu:851190#1", "text": "- Bộ phận:"}
+{"id": "bieu:85119010#1", "text": "- - Loại dùng cho động cơ của phương tiện bay"}
+{"id": "bieu:85119020#1", "text": "- - Sử dụng cho động cơ ô tô"}
+{"id": "bieu:85119090#1", "text": "- - Loại khác"}
+{"id": "bieu:8512#1", "text": "Thiết bị chiếu sáng hoặc thiết bị tín hiệu hoạt động bằng điện (trừ loại thuộc nhóm 85.39), gạt nước, gạt và chống tạo sương và tuyết trên kính chắn, loại dùng cho xe đạp hoặc xe có động cơ"}
+{"id": "bieu:851210#1", "text": "- Thiết bị chiếu sáng hoặc tạo tín hiệu trực quan dùng cho xe đạp"}
+{"id": "bieu:85121000#1", "text": "- Thiết bị chiếu sáng hoặc tạo tín hiệu trực quan dùng cho xe đạp"}
+{"id": "bieu:851220#1", "text": "- Thiết bị chiếu sáng hoặc tạo tín hiệu trực quan khác:"}
+{"id": "bieu:85122020#1", "text": "- - Thiết bị chiếu sáng hoặc tạo tín hiệu trực quan chưa lắp ráp"}
+{"id": "bieu:8512209#1", "text": "- - Loại khác:"}
+{"id": "bieu:85122091#1", "text": "- - - Dùng cho xe máy"}
+{"id": "bieu:85122099#1", "text": "- - - Loại khác"}
+{"id": "bieu:851230#1", "text": "- Thiết bị tín hiệu âm thanh:"}
+{"id": "bieu:85123010#1", "text": "- - Còi, đã lắp ráp"}
+{"id": "bieu:85123020#1", "text": "- - Thiết bị tín hiệu âm thanh chưa lắp ráp"}
+{"id": "bieu:8512309#1", "text": "- - Loại khác:"}
+{"id": "bieu:85123091#1", "text": "- - - Thiết bị dò chướng ngại vật (cảnh báo) cho xe"}
+{"id": "bieu:85123099#1", "text": "- - - Loại khác"}
+{"id": "bieu:851240#1", "text": "- Cái gạt nước, gạt và chống tạo sương và tuyết"}
+{"id": "bieu:85124000#1", "text": "- Cái gạt nước, gạt và chống tạo sương và tuyết"}
+{"id": "bieu:851290#1", "text": "- Bộ phận:"}
+{"id": "bieu:85129010#1", "text": "- - Của hàng hóa thuộc phân nhóm 8512.10"}
+{"id": "bieu:85129020#1", "text": "- - Của hàng hóa thuộc phân nhóm 8512.20, 8512.30 hoặc 8512.40"}
+{"id": "bieu:8513#1", "text": "Đèn điện xách tay được thiết kế để hoạt động bằng nguồn năng lượng riêng của nó (ví dụ, pin khô, ắc qui, magneto), trừ thiết bị chiếu sáng thuộc nhóm 85.12"}
+{"id": "bieu:851310#1", "text": "- Đèn:"}
+{"id": "bieu:85131030#1", "text": "- - Đèn gắn trên mũ thợ mỏ và đèn thợ khai thác đá"}
+{"id": "bieu:85131090#1", "text": "- - Loại khác"}
+{"id": "bieu:851390#1", "text": "- Bộ phận:"}
+{"id": "bieu:85139010#1", "text": "- - Của đèn gắn trên mũ thợ mỏ hoặc của đèn thợ khai thác đá"}
+{"id": "bieu:85139030#1", "text": "- - Bộ phản quang của đèn chớp; chi tiết trượt (gạt) bằng plastic dùng cho cơ cấu công tắc đèn chớp"}
+{"id": "bieu:85139090#1", "text": "- - Loại khác"}
+{"id": "bieu:8514#1", "text": "Lò luyện, nung và lò sấy điện dùng trong công nghiệp hoặc trong phòng thí nghiệm (kể cả các loại hoạt động bằng cảm ứng điện hoặc tổn hao điện môi); các thiết bị khác dùng trong công nghiệp hoặc trong phòng thí nghiệm để xử lý nhiệt các vật liệu bằng cảm ứng điện hoặc tổn hao điện môi"}
+{"id": "bieu:85141#1", "text": "- Lò luyện, nung và lò sấy gia nhiệt bằng điện trở:"}
+{"id": "bieu:851411#1", "text": "- - Lò ép nóng đẳng tĩnh"}
+{"id": "bieu:85141100#1", "text": "- - Lò ép nóng đẳng tĩnh"}
+{"id": "bieu:851419#1", "text": "- - Loại khác"}
+{"id": "bieu:85141900#1", "text": "- - Loại khác"}
+{"id": "bieu:851420#1", "text": "- Lò luyện, nung và lò sấy hoạt động bằng cảm ứng điện hoặc tổn hao điện môi:"}
+{"id": "bieu:85142020#1", "text": "- - Lò luyện, nung hoặc lò sấy điện cho sản xuất tấm mạch in/tấm dây in hoặc mạch in đã lắp ráp"}
+{"id": "bieu:85142090#1", "text": "- - Loại khác"}
+{"id": "bieu:85143#1", "text": "- Lò luyện, nung và lò sấy khác:"}
+{"id": "bieu:851431#1", "text": "- - Lò tia điện tử (tia electron):"}
+{"id": "bieu:85143110#1", "text": "- - - Để sản xuất tấm mạch in/tấm dây in hoặc tấm mạch in đã lắp ráp"}
+{"id": "bieu:85143190#1", "text": "- - - Loại khác"}
+{"id": "bieu:851432#1", "text": "- - Lò hồ quang plasma và chân không:"}
+{"id": "bieu:85143210#1", "text": "- - - Để sản xuất tấm mạch in/tấm dây in hoặc tấm mạch in đã lắp ráp"}
+{"id": "bieu:85143290#1", "text": "- - - Loại khác"}
+{"id": "bieu:851439#1", "text": "- - Loại khác:"}
+{"id": "bieu:85143910#1", "text": "- - - Để sản xuất tấm mạch in/tấm dây in hoặc tấm mạch in đã lắp ráp"}
+{"id": "bieu:85143990#1", "text": "- - - Loại khác"}
+{"id": "bieu:851440#1", "text": "- Thiết bị khác để xử lý nhiệt các vật liệu bằng cảm ứng điện hoặc tổn hao điện môi"}
+{"id": "bieu:85144000#1", "text": "- Thiết bị khác để xử lý nhiệt các vật liệu bằng cảm ứng điện hoặc tổn hao điện môi"}
+{"id": "bieu:851490#1", "text": "- Bộ phận:"}
+{"id": "bieu:85149020#1", "text": "- - Bộ phận của lò luyện, nung hoặc lò sấy điện dùng trong công nghiệp hoặc phòng thí nghiệm cho sản xuất tấm mạch in/tấm dây in hoặc mạch in đã lắp ráp"}
+{"id": "bieu:85149090#1", "text": "- - Loại khác"}
+{"id": "bieu:8515#1", "text": "Máy và thiết bị hàn các loại dùng điện (kể cả khí ga nung nóng bằng điện), dùng chùm tia laser hoặc chùm tia sáng khác hoặc chùm phô-tông, siêu âm, chùm electron, xung từ hoặc hồ quang, có hoặc không có khả năng cắt; máy và thiết bị dùng điện để xì nóng kim loại hoặc gốm kim loại"}
+{"id": "bieu:85151#1", "text": "- Máy và thiết bị để hàn chảy (nguyên lý hàn thiếc, chỉ có phần nguyên liệu hàn được làm nóng chảy, đối tượng được hàn không bị nóng chảy):"}
+{"id": "bieu:851511#1", "text": "- - Mỏ hàn sắt và súng hàn"}
+{"id": "bieu:85151100#1", "text": "- - Mỏ hàn sắt và súng hàn"}
+{"id": "bieu:851519#1", "text": "- - Loại khác:"}
+{"id": "bieu:8515191#1", "text": "- - - Máy và thiết bị hàn các linh kiện trên tấm mạch in/tấm dây in:"}
+{"id": "bieu:85151911#1", "text": "- - - - Máy hàn sóng"}
+{"id": "bieu:85151919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85151990#1", "text": "- - - Loại khác"}
+{"id": "bieu:85152#1", "text": "- Máy và thiết bị để hàn kim loại bằng nguyên lý điện trở:"}
+{"id": "bieu:851521#1", "text": "- - Loại tự động hoàn toàn hoặc một phần"}
+{"id": "bieu:85152100#1", "text": "- - Loại tự động hoàn toàn hoặc một phần"}
+{"id": "bieu:851529#1", "text": "- - Loại khác"}
+{"id": "bieu:85152900#1", "text": "- - Loại khác"}
+{"id": "bieu:85153#1", "text": "- Máy và thiết bị hàn hồ quang kim loại (kể cả hồ quang plasma):"}
+{"id": "bieu:851531#1", "text": "- - Loại tự động hoàn toàn hoặc một phần"}
+{"id": "bieu:85153100#1", "text": "- - Loại tự động hoàn toàn hoặc một phần"}
+{"id": "bieu:851539#1", "text": "- - Loại khác:"}
+{"id": "bieu:85153910#1", "text": "- - - Máy hàn hồ quang dùng điện xoay chiều, kiểu biến thế"}
+{"id": "bieu:85153990#1", "text": "- - - Loại khác"}
+{"id": "bieu:851580#1", "text": "- Máy và thiết bị khác:"}
+{"id": "bieu:85158010#1", "text": "- - Máy và thiết bị điện để xì nóng kim loại hoặc carbua kim loại đã thiêu kết"}
+{"id": "bieu:85158090#1", "text": "- - Loại khác"}
+{"id": "bieu:851590#1", "text": "- Bộ phận:"}
+{"id": "bieu:85159010#1", "text": "- - Của máy hàn hồ quang điện xoay chiều, kiểu biến thế"}
+{"id": "bieu:8515902#1", "text": "- - Các bộ phận của máy và thiết bị để hàn các linh kiện trên tấm mạch in/tấm dây in:"}
+{"id": "bieu:85159021#1", "text": "- - - Của máy hàn sóng"}
+{"id": "bieu:85159029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85159090#1", "text": "- - Loại khác"}
+{"id": "bieu:8516#1", "text": "Dụng cụ điện đun nước nóng tức thời hoặc đun nước nóng có dự trữ và đun nước nóng kiểu nhúng; dụng cụ điện làm nóng không gian và làm nóng đất; dụng cụ nhiệt điện làm tóc (ví dụ, máy sấy tóc, máy uốn tóc, dụng cụ kẹp uốn tóc) và máy sấy làm khô tay; bàn là điện; dụng cụ nhiệt điện gia dụng khác; các loại điện trở đốt nóng bằng điện, trừ loại thuộc nhóm 85.45"}
+{"id": "bieu:851610#1", "text": "- Dụng cụ điện đun nước nóng tức thời hoặc đun nước nóng có dự trữ và đun nước nóng kiểu nhúng:"}
+{"id": "bieu:8516101#1", "text": "- - Loại đun nước nóng tức thời hoặc đun nước nóng có dự trữ:"}
+{"id": "bieu:85161011#1", "text": "- - - Bình thủy điện (water dispenser) đun nước nóng, loại gia dụng (SEN)"}
+{"id": "bieu:85161019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85161030#1", "text": "- - Loại đun nước nóng kiểu nhúng"}
+{"id": "bieu:85162#1", "text": "- Dụng cụ điện làm nóng không gian và làm nóng đất:"}
+{"id": "bieu:851621#1", "text": "- - Loại bức xạ giữ nhiệt"}
+{"id": "bieu:85162100#1", "text": "- - Loại bức xạ giữ nhiệt"}
+{"id": "bieu:851629#1", "text": "- - Loại khác"}
+{"id": "bieu:85162900#1", "text": "- - Loại khác"}
+{"id": "bieu:85163#1", "text": "- Dụng cụ làm tóc hoặc máy sấy làm khô tay nhiệt điện:"}
+{"id": "bieu:851631#1", "text": "- - Máy sấy khô tóc"}
+{"id": "bieu:85163100#1", "text": "- - Máy sấy khô tóc"}
+{"id": "bieu:851632#1", "text": "- - Dụng cụ làm tóc khác"}
+{"id": "bieu:85163200#1", "text": "- - Dụng cụ làm tóc khác"}
+{"id": "bieu:851633#1", "text": "- - Máy sấy làm khô tay"}
+{"id": "bieu:85163300#1", "text": "- - Máy sấy làm khô tay"}
+{"id": "bieu:851640#1", "text": "- Bàn là điện:"}
+{"id": "bieu:85164010#1", "text": "- - Loại được thiết kế sử dụng hơi nước từ hệ thống nồi hơi công nghiệp"}
+{"id": "bieu:85164090#1", "text": "- - Loại khác"}
+{"id": "bieu:851650#1", "text": "- Lò vi sóng"}
+{"id": "bieu:85165000#1", "text": "- Lò vi sóng"}
+{"id": "bieu:851660#1", "text": "- Các loại lò khác; nồi nấu, bếp đun dạng tấm đun, vòng đun sôi, thiết bị kiểu vỉ nướng và lò nướng:"}
+{"id": "bieu:85166010#1", "text": "- - Nồi nấu cơm"}
+{"id": "bieu:85166090#1", "text": "- - Loại khác"}
+{"id": "bieu:85167#1", "text": "- Dụng cụ nhiệt điện khác:"}
+{"id": "bieu:851671#1", "text": "- - Dụng cụ pha chè hoặc cà phê"}
+{"id": "bieu:85167100#1", "text": "- - Dụng cụ pha chè hoặc cà phê"}
+{"id": "bieu:851672#1", "text": "- - Lò nướng bánh (toasters)"}
+{"id": "bieu:85167200#1", "text": "- - Lò nướng bánh (toasters)"}
+{"id": "bieu:851679#1", "text": "- - Loại khác:"}
+{"id": "bieu:85167910#1", "text": "- - - Ấm đun nước"}
+{"id": "bieu:85167990#1", "text": "- - - Loại khác"}
+{"id": "bieu:851680#1", "text": "- Điện trở đốt nóng bằng điện:"}
+{"id": "bieu:85168010#1", "text": "- - Dùng cho máy đúc chữ hoặc máy sắp chữ; dùng cho lò công nghiệp"}
+{"id": "bieu:85168030#1", "text": "- - Dùng cho thiết bị gia dụng"}
+{"id": "bieu:85168090#1", "text": "- - Loại khác"}
+{"id": "bieu:851690#1", "text": "- Bộ phận:"}
+{"id": "bieu:8516902#1", "text": "- - Của hàng hóa thuộc phân nhóm 8516.33, 8516.50, 8516.60, 8516.71 hoặc 8516.79.10:"}
+{"id": "bieu:85169021#1", "text": "- - - Các tấm toả nhiệt (sealed hotplates) dùng cho thiết bị gia dụng"}
+{"id": "bieu:85169029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85169030#1", "text": "- - Của hàng hóa thuộc phân nhóm 8516.10"}
+{"id": "bieu:85169040#1", "text": "- - Của điện trở đốt nóng bằng điện dùng cho máy đúc chữ hoặc máy sắp chữ"}
+{"id": "bieu:85169090#1", "text": "- - Loại khác"}
+{"id": "bieu:8517#1", "text": "Bộ điện thoại, kể cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28"}
+{"id": "bieu:85171#1", "text": "- Bộ điện thoại, kể cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác:"}
+{"id": "bieu:851711#1", "text": "- - Bộ điện thoại hữu tuyến với điện thoại cầm tay không dây"}
+{"id": "bieu:85171100#1", "text": "- - Bộ điện thoại hữu tuyến với điện thoại cầm tay không dây"}
+{"id": "bieu:851713#1", "text": "- - Điện thoại thông minh"}
+{"id": "bieu:85171300#1", "text": "- - Điện thoại thông minh"}
+{"id": "bieu:851714#1", "text": "- - Điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác"}
+{"id": "bieu:85171400#1", "text": "- - Điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác"}
+{"id": "bieu:851718#1", "text": "- - Loại khác"}
+{"id": "bieu:85171800#1", "text": "- - Loại khác"}
+{"id": "bieu:85176#1", "text": "- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng):"}
+{"id": "bieu:851761#1", "text": "- - Thiết bị trạm gốc"}
+{"id": "bieu:85176100#1", "text": "- - Thiết bị trạm gốc"}
+{"id": "bieu:851762#1", "text": "- - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến:"}
+{"id": "bieu:85176210#1", "text": "- - - Thiết bị phát và thu sóng vô tuyến sử dụng cho phiên dịch trực tiếp tại các hội nghị sử dụng nhiều thứ tiếng"}
+{"id": "bieu:85176230#1", "text": "- - - Thiết bị chuyển mạch điện báo hoặc điện thoại"}
+{"id": "bieu:8517624#1", "text": "- - - Thiết bị dùng cho hệ thống hữu tuyến sóng mang hoặc hệ thống hữu tuyến kỹ thuật số:"}
+{"id": "bieu:85176241#1", "text": "- - - - Bộ điều chế/giải điều chế (modems) kể cả loại sử dụng cáp nối và dạng thẻ cắm"}
+{"id": "bieu:85176242#1", "text": "- - - - Bộ tập trung hoặc bộ dồn kênh"}
+{"id": "bieu:85176243#1", "text": "- - - - Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ định tuyến và các thiết bị tương tự khác được thiết kế chỉ để kết nối với máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:85176249#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8517625#1", "text": "- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu:"}
+{"id": "bieu:85176251#1", "text": "- - - - Thiết bị mạng nội bộ không dây"}
+{"id": "bieu:85176252#1", "text": "- - - - Thiết bị phát và thu dùng cho phiên dịch trực tiếp tại các hội nghị sử dụng nhiều thứ tiếng"}
+{"id": "bieu:85176253#1", "text": "- - - - Thiết bị phát khác dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"}
+{"id": "bieu:85176259#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8517626#1", "text": "- - - Thiết bị truyền dẫn khác:"}
+{"id": "bieu:85176261#1", "text": "- - - - Dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"}
+{"id": "bieu:85176269#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8517629#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85176291#1", "text": "- - - - Thiết bị thu xách tay để gọi, báo hiệu hoặc nhắn tin và thiết bị cảnh báo bằng tin nhắn, kể cả máy nhắn tin"}
+{"id": "bieu:85176292#1", "text": "- - - - Dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"}
+{"id": "bieu:85176299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:851769#1", "text": "- - Loại khác"}
+{"id": "bieu:85176900#1", "text": "- - Loại khác"}
+{"id": "bieu:85177#1", "text": "- Bộ phận:"}
+{"id": "bieu:851771#1", "text": "- - Ăng ten và bộ phản xạ của ăng ten; các bộ phận sử dụng kèm"}
+{"id": "bieu:85177100#1", "text": "- - Ăng ten và bộ phản xạ của ăng ten; các bộ phận sử dụng kèm"}
+{"id": "bieu:851779#1", "text": "- - Loại khác:"}
+{"id": "bieu:85177910#1", "text": "- - - Của bộ điều khiển và bộ thích ứng (adaptor) kể cả cổng nối, cầu nối và bộ định tuyến"}
+{"id": "bieu:8517792#1", "text": "- - - Của thiết bị truyền dẫn, trừ loại dùng cho phát thanh sóng vô tuyến hoặc thiết bị phát truyền hình, hoặc của loại thiết bị thu xách tay để gọi, báo hiệu hoặc nhắn tin và thiết bị cảnh báo bằng tin nhắn, kể cả máy nhắn tin:"}
+{"id": "bieu:85177921#1", "text": "- - - - Của điện thoại di động (cellular telephones)"}
+{"id": "bieu:85177929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8517793#1", "text": "- - - Tấm mạch in khác, đã lắp ráp:"}
+{"id": "bieu:85177931#1", "text": "- - - - Dùng cho điện thoại hoặc điện báo hữu tuyến"}
+{"id": "bieu:85177932#1", "text": "- - - - Dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"}
+{"id": "bieu:85177939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8517799#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85177991#1", "text": "- - - - Dùng cho điện thoại hoặc điện báo hữu tuyến"}
+{"id": "bieu:85177992#1", "text": "- - - - Dùng cho điện báo hoặc điện thoại truyền dẫn dưới dạng sóng vô tuyến"}
+{"id": "bieu:85177999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8518#1", "text": "Micro và giá đỡ micro; loa, đã hoặc chưa lắp ráp vào trong vỏ loa; tai nghe có khung chụp qua đầu và tai nghe không có khung chụp qua đầu, có hoặc không ghép nối với một micro, và các bộ gồm có một micro và một hoặc nhiều loa; thiết bị điện khuếch đại âm tần; bộ tăng âm điện"}
+{"id": "bieu:851810#1", "text": "- Micro và giá đỡ micro:"}
+{"id": "bieu:8518101#1", "text": "- - Micro:"}
+{"id": "bieu:85181011#1", "text": "- - - Micro có dải tần số từ 300 Hz đến 3.400 Hz, với đường kính không quá 10 mm và cao không quá 3 mm, dùng trong viễn thông"}
+{"id": "bieu:85181019#1", "text": "- - - Micro khác, đã hoặc chưa lắp ráp cùng với giá đỡ micro"}
+{"id": "bieu:85181090#1", "text": "- - Loại khác"}
+{"id": "bieu:85182#1", "text": "- Loa, đã hoặc chưa lắp vào vỏ loa:"}
+{"id": "bieu:851821#1", "text": "- - Loa đơn, đã lắp vào vỏ loa:"}
+{"id": "bieu:85182110#1", "text": "- - - Loa thùng"}
+{"id": "bieu:85182190#1", "text": "- - - Loại khác"}
+{"id": "bieu:851822#1", "text": "- - Bộ loa, đã lắp vào cùng một vỏ loa:"}
+{"id": "bieu:85182210#1", "text": "- - - Loa thùng"}
+{"id": "bieu:85182290#1", "text": "- - - Loại khác"}
+{"id": "bieu:851829#1", "text": "- - Loại khác:"}
+{"id": "bieu:85182920#1", "text": "- - - Loa, không có vỏ, có dải tần số 300 Hz đến 3.400 Hz, với đường kính không quá 50 mm, dùng trong viễn thông"}
+{"id": "bieu:85182990#1", "text": "- - - Loại khác"}
+{"id": "bieu:851830#1", "text": "- Tai nghe có khung chụp qua đầu và tai nghe không có khung chụp qua đầu, có hoặc không nối với một micro, và các bộ gồm một micro và một hoặc nhiều loa:"}
+{"id": "bieu:85183010#1", "text": "- - Tai nghe có khung chụp qua đầu"}
+{"id": "bieu:85183020#1", "text": "- - Tai nghe không có khung chụp qua đầu"}
+{"id": "bieu:85183040#1", "text": "- - Tay cầm nghe - nói của điện thoại hữu tuyến"}
+{"id": "bieu:8518305#1", "text": "- - Bộ micro/loa kết hợp khác:"}
+{"id": "bieu:85183051#1", "text": "- - - Dùng cho hàng hóa thuộc phân nhóm 8517.13.00 và 8517.14.00"}
+{"id": "bieu:85183059#1", "text": "- - - Loại khác"}
+{"id": "bieu:85183090#1", "text": "- - Loại khác"}
+{"id": "bieu:851840#1", "text": "- Thiết bị điện khuyếch đại âm tần:"}
+{"id": "bieu:85184020#1", "text": "- - Sử dụng như bộ lặp (nhắc lại) trong điện thoại hữu tuyến"}
+{"id": "bieu:85184030#1", "text": "- - Sử dụng như bộ lặp (nhắc lại) trong điện thoại, trừ điện thoại hữu tuyến"}
+{"id": "bieu:85184040#1", "text": "- - Loại khác, có từ 6 đường tín hiệu đầu vào trở lên, có hoặc không kết hợp với phần tử dùng cho khuếch đại công suất"}
+{"id": "bieu:85184090#1", "text": "- - Loại khác"}
+{"id": "bieu:851850#1", "text": "- Bộ tăng âm điện:"}
+{"id": "bieu:85185010#1", "text": "- - Có dải công suất từ 240 W trở lên"}
+{"id": "bieu:85185020#1", "text": "- - Loại khác, có loa, loại thích hợp cho phát sóng, có giải điện áp từ 50 V trở lên nhưng không quá 100 V"}
+{"id": "bieu:85185090#1", "text": "- - Loại khác"}
+{"id": "bieu:851890#1", "text": "- Bộ phận:"}
+{"id": "bieu:85189010#1", "text": "- - Của hàng hóa thuộc phân nhóm 8518.10.11, 8518.29.20, 8518.30.40 hoặc 8518.40.20, kể cả mạch in đã lắp ráp"}
+{"id": "bieu:85189020#1", "text": "- - Của hàng hóa thuộc phân nhóm 8518.40.40"}
+{"id": "bieu:85189030#1", "text": "- - Của hàng hóa thuộc phân nhóm 8518.21 hoặc 8518.22"}
+{"id": "bieu:85189040#1", "text": "- - Của hàng hóa thuộc phân nhóm 8518.29.90"}
+{"id": "bieu:85189090#1", "text": "- - Loại khác"}
+{"id": "bieu:8519#1", "text": "Thiết bị ghi hoặc tái tạo âm thanh"}
+{"id": "bieu:851920#1", "text": "- Thiết bị hoạt động bằng tiền xu, tiền giấy, thẻ ngân hàng, token hoặc bằng phương tiện thanh toán khác:"}
+{"id": "bieu:85192010#1", "text": "- - Máy ghi hoạt động bằng đồng xu, token hoặc đĩa"}
+{"id": "bieu:85192090#1", "text": "- - Loại khác"}
+{"id": "bieu:851930#1", "text": "- Đầu quay đĩa (có thể có bộ phận lưu trữ) nhưng không có bộ phận khuếch đại và không có bộ phận phát âm thanh (loa)"}
+{"id": "bieu:85193000#1", "text": "- Đầu quay đĩa (có thể có bộ phận lưu trữ) nhưng không có bộ phận khuếch đại và không có bộ phận phát âm thanh (loa)"}
+{"id": "bieu:85198#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:851981#1", "text": "- - Thiết bị truyền thông sử dụng công nghệ từ tính, quang học hoặc bán dẫn:"}
+{"id": "bieu:85198110#1", "text": "- - - Máy ghi âm cassette bỏ túi, kích thước không quá 170 mm x 100 mm x 45 mm"}
+{"id": "bieu:85198120#1", "text": "- - - Máy ghi âm cassette, có bộ phận khuếch đại và một hoặc nhiều loa, hoạt động chỉ bằng nguồn điện ngoài"}
+{"id": "bieu:85198130#1", "text": "- - - Đầu đĩa compact"}
+{"id": "bieu:8519814#1", "text": "- - - Máy sao âm:"}
+{"id": "bieu:85198141#1", "text": "- - - - Loại dùng cho điện ảnh hoặc phát thanh"}
+{"id": "bieu:85198149#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85198150#1", "text": "- - - Máy ghi điều lọc (dictating machines), loại chỉ hoạt động bằng nguồn điện ngoài"}
+{"id": "bieu:8519816#1", "text": "- - - Máy ghi băng từ có gắn với thiết bị tái tạo âm thanh, loại âm thanh số:"}
+{"id": "bieu:85198161#1", "text": "- - - - Loại dùng cho điện ảnh hoặc phát thanh"}
+{"id": "bieu:85198162#1", "text": "- - - - Máy trả lời điện thoại"}
+{"id": "bieu:85198169#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8519817#1", "text": "- - - Thiết bị tái tạo âm thanh khác, kiểu cassette:"}
+{"id": "bieu:85198171#1", "text": "- - - - Loại dùng cho điện ảnh hoặc phát thanh (SEN)"}
+{"id": "bieu:85198179#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8519819#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85198191#1", "text": "- - - - Loại dùng cho điện ảnh hoặc phát thanh"}
+{"id": "bieu:85198199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:851989#1", "text": "- - Loại khác:"}
+{"id": "bieu:85198910#1", "text": "- - - Máy tái tạo âm thanh dùng trong điện ảnh"}
+{"id": "bieu:85198920#1", "text": "- - - Máy quay đĩa (record players) có hoặc không có loa"}
+{"id": "bieu:85198930#1", "text": "- - - Loại dùng cho điện ảnh hoặc phát thanh"}
+{"id": "bieu:85198940#1", "text": "- - - Thiết bị tái tạo âm thanh khác"}
+{"id": "bieu:85198990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8521#1", "text": "Thiết bị ghi hoặc tái tạo video, có hoặc không gắn bộ phận thu tín hiệu video"}
+{"id": "bieu:852110#1", "text": "- Loại dùng băng từ:"}
+{"id": "bieu:85211010#1", "text": "- - Loại dùng cho điện ảnh hoặc phát thanh truyền hình (SEN)"}
+{"id": "bieu:85211090#1", "text": "- - Loại khác"}
+{"id": "bieu:852190#1", "text": "- Loại khác:"}
+{"id": "bieu:8521901#1", "text": "- - Đầu đĩa laser:"}
+{"id": "bieu:85219011#1", "text": "- - - Loại dùng cho điện ảnh hoặc phát thanh truyền hình (SEN)"}
+{"id": "bieu:85219019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8521909#1", "text": "- - Loại khác:"}
+{"id": "bieu:85219091#1", "text": "- - - Loại dùng cho điện ảnh hoặc phát thanh truyền hình (SEN)"}
+{"id": "bieu:85219099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8522#1", "text": "Bộ phận và phụ kiện chỉ dùng hoặc chủ yếu dùng cho các thiết bị của nhóm 85.19 hoặc 85.21"}
+{"id": "bieu:852210#1", "text": "- Cụm đầu đọc - ghi"}
+{"id": "bieu:85221000#1", "text": "- Cụm đầu đọc - ghi"}
+{"id": "bieu:852290#1", "text": "- Loại khác:"}
+{"id": "bieu:85229020#1", "text": "- - Tấm mạch in đã lắp ráp dùng cho máy trả lời điện thoại"}
+{"id": "bieu:85229030#1", "text": "- - Tấm mạch in đã lắp ráp dùng cho máy ghi hoặc tái tạo âm thanh dùng trong lĩnh vực điện ảnh"}
+{"id": "bieu:85229040#1", "text": "- - Cơ cấu ghi hoặc đọc băng video hoặc audio và đĩa compact"}
+{"id": "bieu:85229050#1", "text": "- - Đầu đọc hình hoặc âm thanh, kiểu từ tính; đầu và thanh xoá từ"}
+{"id": "bieu:8522909#1", "text": "- - Loại khác:"}
+{"id": "bieu:85229091#1", "text": "- - - Bộ phận và phụ kiện khác của thiết bị ghi hoặc tái tạo âm thanh dùng trong điện ảnh"}
+{"id": "bieu:85229092#1", "text": "- - - Bộ phận khác của máy trả lời điện thoại"}
+{"id": "bieu:85229093#1", "text": "- - - Bộ phận và phụ kiện khác của hàng hóa thuộc phân nhóm 8519.81 hoặc nhóm 85.21"}
+{"id": "bieu:85229099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8523#1", "text": "Đĩa, băng, các thiết bị lưu trữ bền vững, thể rắn, “thẻ thông minh” và các phương tiện lưu trữ thông tin khác để ghi âm thanh hoặc các nội dung, hình thức thể hiện khác, đã hoặc chưa ghi, kể cả bản khuôn mẫu và bản gốc để sản xuất băng đĩa, nhưng không bao gồm các sản phẩm của Chương 37"}
+{"id": "bieu:85232#1", "text": "- Phương tiện lưu trữ thông tin từ tính:"}
+{"id": "bieu:852321#1", "text": "- - Thẻ có dải từ:"}
+{"id": "bieu:85232110#1", "text": "- - - Chưa ghi"}
+{"id": "bieu:85232190#1", "text": "- - - Loại khác"}
+{"id": "bieu:852329#1", "text": "- - Loại khác:"}
+{"id": "bieu:852329:td1#1", "text": "- - - Băng từ, có chiều rộng không quá 4 mm:"}
+{"id": "bieu:8523291#1", "text": "- - - - Loại chưa ghi:"}
+{"id": "bieu:85232911#1", "text": "- - - - - Băng máy tính"}
+{"id": "bieu:85232919#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8523292#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85232921#1", "text": "- - - - - Băng video"}
+{"id": "bieu:85232929#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:852329:td2#1", "text": "- - - Băng từ, có chiều rộng trên 4 mm nhưng không quá 6,5 mm:"}
+{"id": "bieu:8523293#1", "text": "- - - - Loại chưa ghi:"}
+{"id": "bieu:85232931#1", "text": "- - - - - Băng máy tính"}
+{"id": "bieu:85232933#1", "text": "- - - - - Băng video"}
+{"id": "bieu:85232939#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8523294#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85232941#1", "text": "- - - - - Băng máy tính"}
+{"id": "bieu:85232942#1", "text": "- - - - - Loại dùng cho điện ảnh"}
+{"id": "bieu:85232943#1", "text": "- - - - - Băng video khác"}
+{"id": "bieu:85232949#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:852329:td3#1", "text": "- - - Băng từ, có chiều rộng trên 6,5 mm:"}
+{"id": "bieu:8523295#1", "text": "- - - - Loại chưa ghi:"}
+{"id": "bieu:85232951#1", "text": "- - - - - Băng máy tính"}
+{"id": "bieu:85232952#1", "text": "- - - - - Băng video"}
+{"id": "bieu:85232959#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8523296#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85232961#1", "text": "- - - - - Loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85232962#1", "text": "- - - - - Loại dùng cho điện ảnh"}
+{"id": "bieu:85232963#1", "text": "- - - - - Băng video khác"}
+{"id": "bieu:85232969#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:852329:td4#1", "text": "- - - Đĩa từ:"}
+{"id": "bieu:8523297#1", "text": "- - - - Loại chưa ghi:"}
+{"id": "bieu:85232971#1", "text": "- - - - - Đĩa cứng và đĩa mềm máy vi tính"}
+{"id": "bieu:85232979#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8523298#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:8523298:td1#1", "text": "- - - - - Loại để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh:"}
+{"id": "bieu:85232981#1", "text": "- - - - - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85232982#1", "text": "- - - - - - Loại khác"}
+{"id": "bieu:85232983#1", "text": "- - - - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85232985#1", "text": "- - - - - Loại khác, chứa phim điện ảnh trừ phim thời sự, phim du lịch, phim kỹ thuật, phim khoa học, và phim tài liệu khác"}
+{"id": "bieu:85232986#1", "text": "- - - - - Loại khác, dùng cho điện ảnh"}
+{"id": "bieu:85232989#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8523299#1", "text": "- - - Loại khác:"}
+{"id": "bieu:8523299:td1#1", "text": "- - - - Loại chưa ghi:"}
+{"id": "bieu:85232991#1", "text": "- - - - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85232992#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8523299:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:8523299:td2:td1#1", "text": "- - - - - Loại để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh:"}
+{"id": "bieu:85232993#1", "text": "- - - - - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85232994#1", "text": "- - - - - - Loại khác"}
+{"id": "bieu:85232995#1", "text": "- - - - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85232999#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:85234#1", "text": "- Phương tiện lưu trữ thông tin quang học:"}
+{"id": "bieu:852341#1", "text": "- - Loại chưa ghi:"}
+{"id": "bieu:85234110#1", "text": "- - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85234190#1", "text": "- - - Loại khác"}
+{"id": "bieu:852349#1", "text": "- - Loại khác:"}
+{"id": "bieu:8523491#1", "text": "- - - Đĩa dùng cho hệ thống đọc bằng laser:"}
+{"id": "bieu:85234911#1", "text": "- - - - Loại sử dụng để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh"}
+{"id": "bieu:8523491:td1#1", "text": "- - - - Loại chỉ sử dụng để tái tạo âm thanh:"}
+{"id": "bieu:85234912#1", "text": "- - - - - Đĩa chứa nội dung giáo dục, kỹ thuật, khoa học, lịch sử hoặc văn hóa"}
+{"id": "bieu:85234913#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:85234914#1", "text": "- - - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85234915#1", "text": "- - - - Loại khác, chứa phim điện ảnh trừ phim thời sự, phim du lịch, phim kỹ thuật, phim khoa học, và phim tài liệu khác"}
+{"id": "bieu:85234916#1", "text": "- - - - Loại khác, dùng cho điện ảnh"}
+{"id": "bieu:85234919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8523499#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85234991#1", "text": "- - - - Loại sử dụng để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh"}
+{"id": "bieu:85234992#1", "text": "- - - - Loại chỉ sử dụng để tái tạo âm thanh"}
+{"id": "bieu:85234993#1", "text": "- - - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85234999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85235#1", "text": "- Phương tiện lưu trữ thông tin bán dẫn:"}
+{"id": "bieu:852351#1", "text": "- - Các thiết bị lưu trữ bền vững, thể rắn:"}
+{"id": "bieu:8523511#1", "text": "- - - Loại chưa ghi:"}
+{"id": "bieu:85235111#1", "text": "- - - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85235119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:852351:td1#1", "text": "- - - Loại khác:"}
+{"id": "bieu:8523512#1", "text": "- - - - Loại để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh:"}
+{"id": "bieu:85235121#1", "text": "- - - - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85235129#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:85235130#1", "text": "- - - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:8523519#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85235191#1", "text": "- - - - - Loại khác, chứa phim điện ảnh trừ phim thời sự, phim du lịch, phim kỹ thuật, phim khoa học, và phim tài liệu khác"}
+{"id": "bieu:85235192#1", "text": "- - - - - Loại khác, dùng cho điện ảnh"}
+{"id": "bieu:85235199#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:852352#1", "text": "- - \"Thẻ thông minh\""}
+{"id": "bieu:85235200#1", "text": "- - \"Thẻ thông minh\""}
+{"id": "bieu:852359#1", "text": "- - Loại khác:"}
+{"id": "bieu:85235910#1", "text": "- - - Thẻ không tiếp xúc (dạng \"card\" và dạng \"tag\")(*)"}
+{"id": "bieu:8523592#1", "text": "- - - Loại khác, chưa ghi:"}
+{"id": "bieu:85235921#1", "text": "- - - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85235929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:852359:td1#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85235930#1", "text": "- - - - Loại sử dụng để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh"}
+{"id": "bieu:85235940#1", "text": "- - - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85235990#1", "text": "- - - - Loại khác"}
+{"id": "bieu:852380#1", "text": "- Loại khác:"}
+{"id": "bieu:85238040#1", "text": "- - Đĩa ghi âm sử dụng kỹ thuật analog"}
+{"id": "bieu:8523805#1", "text": "- - Loại khác, chưa ghi:"}
+{"id": "bieu:85238051#1", "text": "- - - Loại dùng cho máy vi tính"}
+{"id": "bieu:85238059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8523809#1", "text": "- - Loại khác:"}
+{"id": "bieu:85238091#1", "text": "- - - Loại sử dụng để tái tạo các hiện tượng trừ âm thanh hoặc hình ảnh"}
+{"id": "bieu:85238092#1", "text": "- - - Loại khác, loại sử dụng để tái tạo các tập lệnh, dữ liệu, âm thanh và hình ảnh, được ghi ở dạng mã nhị phân để máy có thể đọc được, và có thể thao tác hoặc có thể tương tác với người sử dụng, thông qua một máy xử lý dữ liệu tự động; phương tiện lưu trữ được định dạng riêng (đã ghi)"}
+{"id": "bieu:85238099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8524#1", "text": "Mô-đun màn hình dẹt, có hoặc không tích hợp màn hình cảm ứng"}
+{"id": "bieu:85241#1", "text": "- Không có trình điều khiển (driver) hoặc mạch điều khiển:"}
+{"id": "bieu:852411#1", "text": "- - Bằng tinh thể lỏng"}
+{"id": "bieu:85241100#1", "text": "- - Bằng tinh thể lỏng"}
+{"id": "bieu:852412#1", "text": "- - Bằng đi-ốt phát quang hữu cơ (OLED)"}
+{"id": "bieu:85241200#1", "text": "- - Bằng đi-ốt phát quang hữu cơ (OLED)"}
+{"id": "bieu:852419#1", "text": "- - Loại khác"}
+{"id": "bieu:85241900#1", "text": "- - Loại khác"}
+{"id": "bieu:85249#1", "text": "- Loại khác:"}
+{"id": "bieu:852491#1", "text": "- - Bằng tinh thể lỏng"}
+{"id": "bieu:85249100#1", "text": "- - Bằng tinh thể lỏng"}
+{"id": "bieu:852492#1", "text": "- - Bằng đi-ốt phát quang hữu cơ (OLED)"}
+{"id": "bieu:85249200#1", "text": "- - Bằng đi-ốt phát quang hữu cơ (OLED)"}
+{"id": "bieu:852499#1", "text": "- - Loại khác"}
+{"id": "bieu:85249900#1", "text": "- - Loại khác"}
+{"id": "bieu:8525#1", "text": "Thiết bị phát dùng cho phát thanh sóng vô tuyến hoặc truyền hình, có hoặc không gắn với thiết bị thu hoặc ghi hoặc tái tạo âm thanh; camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh"}
+{"id": "bieu:852550#1", "text": "- Thiết bị phát"}
+{"id": "bieu:85255000#1", "text": "- Thiết bị phát"}
+{"id": "bieu:852560#1", "text": "- Thiết bị phát có gắn với thiết bị thu"}
+{"id": "bieu:85256000#1", "text": "- Thiết bị phát có gắn với thiết bị thu"}
+{"id": "bieu:85258#1", "text": "- Camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh:"}
+{"id": "bieu:852581#1", "text": "- - Loại tốc độ cao nêu tại Chú giải Phân nhóm 1 của Chương này:"}
+{"id": "bieu:85258110#1", "text": "- - - Camera ghi hình ảnh"}
+{"id": "bieu:85258120#1", "text": "- - - Camera truyền hình"}
+{"id": "bieu:85258190#1", "text": "- - - Loại khác"}
+{"id": "bieu:852582#1", "text": "- - Loại khác, được làm cứng bức xạ hoặc chịu bức xạ nêu tại Chú giải Phân nhóm 2 của Chương này:"}
+{"id": "bieu:85258210#1", "text": "- - - Camera ghi hình ảnh"}
+{"id": "bieu:85258220#1", "text": "- - - Camera truyền hình"}
+{"id": "bieu:85258290#1", "text": "- - - Loại khác"}
+{"id": "bieu:852583#1", "text": "- - Loại khác, loại nhìn ban đêm nêu tại Chú giải Phân nhóm 3 của Chương này:"}
+{"id": "bieu:85258310#1", "text": "- - - Camera ghi hình ảnh"}
+{"id": "bieu:85258320#1", "text": "- - - Camera truyền hình"}
+{"id": "bieu:85258390#1", "text": "- - - Loại khác"}
+{"id": "bieu:852589#1", "text": "- - Loại khác:"}
+{"id": "bieu:85258910#1", "text": "- - - Camera ghi hình ảnh"}
+{"id": "bieu:85258920#1", "text": "- - - Camera truyền hình"}
+{"id": "bieu:85258930#1", "text": "- - - Webcam"}
+{"id": "bieu:85258990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8526#1", "text": "Ra đa, các thiết bị dẫn đường bằng sóng vô tuyến và các thiết bị điều khiển từ xa bằng vô tuyến"}
+{"id": "bieu:852610#1", "text": "- Ra đa:"}
+{"id": "bieu:85261010#1", "text": "- - Ra đa, loại dùng trên mặt đất, hoặc trang bị trên máy bay dân dụng, hoặc chỉ dùng cho tàu thuyền đi biển"}
+{"id": "bieu:85261090#1", "text": "- - Loại khác"}
+{"id": "bieu:85269#1", "text": "- Loại khác:"}
+{"id": "bieu:852691#1", "text": "- - Thiết bị dẫn đường bằng sóng vô tuyến:"}
+{"id": "bieu:85269110#1", "text": "- - - Thiết bị dẫn đường bằng sóng vô tuyến, loại dùng trên máy bay dân dụng, hoặc chỉ dùng cho tàu thuyền đi biển"}
+{"id": "bieu:85269190#1", "text": "- - - Loại khác"}
+{"id": "bieu:852692#1", "text": "- - Thiết bị điều khiển từ xa bằng sóng vô tuyến"}
+{"id": "bieu:85269200#1", "text": "- - Thiết bị điều khiển từ xa bằng sóng vô tuyến"}
+{"id": "bieu:8527#1", "text": "Thiết bị thu dùng cho phát thanh sóng vô tuyến, có hoặc không kết hợp với thiết bị ghi hoặc tái tạo âm thanh hoặc với đồng hồ, trong cùng một khối"}
+{"id": "bieu:85271#1", "text": "- Máy thu thanh sóng vô tuyến có thể hoạt động không cần dùng nguồn điện ngoài:"}
+{"id": "bieu:852712#1", "text": "- - Radio cát sét loại bỏ túi"}
+{"id": "bieu:85271200#1", "text": "- - Radio cát sét loại bỏ túi"}
+{"id": "bieu:852713#1", "text": "- - Thiết bị khác kết hợp với thiết bị ghi hoặc tái tạo âm thanh:"}
+{"id": "bieu:85271310#1", "text": "- - - Loại xách tay"}
+{"id": "bieu:85271390#1", "text": "- - - Loại khác"}
+{"id": "bieu:852719#1", "text": "- - Loại khác:"}
+{"id": "bieu:85271920#1", "text": "- - - Loại xách tay"}
+{"id": "bieu:85271990#1", "text": "- - - Loại khác"}
+{"id": "bieu:85272#1", "text": "- Máy thu thanh sóng vô tuyến không thể hoạt động khi không có nguồn điện ngoài, loại dùng cho xe có động cơ:"}
+{"id": "bieu:852721#1", "text": "- - Kết hợp với thiết bị ghi hoặc tái tạo âm thanh:"}
+{"id": "bieu:85272110#1", "text": "- - - Có khả năng nhận và giải mã tín hiệu hệ thống dữ liệu vô tuyến kỹ thuật số"}
+{"id": "bieu:85272190#1", "text": "- - - Loại khác"}
+{"id": "bieu:852729#1", "text": "- - Loại khác"}
+{"id": "bieu:85272900#1", "text": "- - Loại khác"}
+{"id": "bieu:85279#1", "text": "- Loại khác:"}
+{"id": "bieu:852791#1", "text": "- - Kết hợp với thiết bị ghi hoặc tái tạo âm thanh:"}
+{"id": "bieu:85279110#1", "text": "- - - Loại xách tay"}
+{"id": "bieu:85279190#1", "text": "- - - Loại khác"}
+{"id": "bieu:852792#1", "text": "- - Không kết hợp với thiết bị ghi hoặc tái tạo âm thanh nhưng gắn với đồng hồ:"}
+{"id": "bieu:85279220#1", "text": "- - - Hoạt động bằng nguồn điện lưới"}
+{"id": "bieu:85279290#1", "text": "- - - Loại khác"}
+{"id": "bieu:852799#1", "text": "- - Loại khác:"}
+{"id": "bieu:85279920#1", "text": "- - - Hoạt động bằng nguồn điện lưới"}
+{"id": "bieu:85279990#1", "text": "- - - Loại khác"}
+{"id": "bieu:8528#1", "text": "Màn hình và máy chiếu, không gắn với thiết bị thu dùng trong truyền hình; thiết bị thu dùng trong truyền hình, có hoặc không gắn với máy thu thanh sóng vô tuyến hoặc thiết bị ghi hoặc tái tạo âm thanh hoặc hình ảnh"}
+{"id": "bieu:85284#1", "text": "- Màn hình sử dụng ống đèn hình tia ca-tốt:"}
+{"id": "bieu:852842#1", "text": "- - Có khả năng kết nối trực tiếp và được thiết kế để dùng cho máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:85284200#1", "text": "- - Có khả năng kết nối trực tiếp và được thiết kế để dùng cho máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:852849#1", "text": "- - Loại khác:"}
+{"id": "bieu:85284910#1", "text": "- - - Loại màu"}
+{"id": "bieu:85284920#1", "text": "- - - Loại đơn sắc"}
+{"id": "bieu:85285#1", "text": "- Màn hình khác:"}
+{"id": "bieu:852852#1", "text": "- - Có khả năng kết nối trực tiếp và được thiết kế để dùng cho máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:85285200#1", "text": "- - Có khả năng kết nối trực tiếp và được thiết kế để dùng cho máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:852859#1", "text": "- - Loại khác:"}
+{"id": "bieu:85285910#1", "text": "- - - Loại màu"}
+{"id": "bieu:85285920#1", "text": "- - - Loại đơn sắc"}
+{"id": "bieu:85286#1", "text": "- Máy chiếu:"}
+{"id": "bieu:852862#1", "text": "- - Có khả năng kết nối trực tiếp và được thiết kế để dùng cho máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:85286200#1", "text": "- - Có khả năng kết nối trực tiếp và được thiết kế để dùng cho máy xử lý dữ liệu tự động thuộc nhóm 84.71"}
+{"id": "bieu:852869#1", "text": "- - Loại khác:"}
+{"id": "bieu:85286910#1", "text": "- - - Công suất chiếu lên màn ảnh có đường chéo từ 300 inch trở lên"}
+{"id": "bieu:85286990#1", "text": "- - - Loại khác"}
+{"id": "bieu:85287#1", "text": "- Thiết bị thu dùng trong truyền hình, có hoặc không gắn với thiết bị thu thanh sóng vô tuyến hoặc thiết bị ghi hoặc tái tạo âm thanh hoặc hình ảnh:"}
+{"id": "bieu:852871#1", "text": "- - Không thiết kế để gắn với thiết bị hiển thị video hoặc màn ảnh:"}
+{"id": "bieu:8528711#1", "text": "- - - Set top boxes có chức năng tương tác thông tin:"}
+{"id": "bieu:85287111#1", "text": "- - - - Hoạt động bằng nguồn điện lưới"}
+{"id": "bieu:85287119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8528719#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85287191#1", "text": "- - - - Hoạt động bằng nguồn điện lưới"}
+{"id": "bieu:85287199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:852872#1", "text": "- - Loại khác, màu:"}
+{"id": "bieu:85287210#1", "text": "- - - Hoạt động bằng pin"}
+{"id": "bieu:8528729#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85287291#1", "text": "- - - - Loại sử dụng ống đèn hình tia ca-tốt"}
+{"id": "bieu:85287292#1", "text": "- - - - Loại màn hình tinh thể lỏng (LCD), đi-ốt phát quang (LED) và màn hình dẹt khác"}
+{"id": "bieu:85287299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:852873#1", "text": "- - Loại khác, đơn sắc"}
+{"id": "bieu:85287300#1", "text": "- - Loại khác, đơn sắc"}
+{"id": "bieu:8529#1", "text": "Bộ phận chỉ dùng hoặc chủ yếu dùng với các thiết bị thuộc các nhóm từ 85.24 đến 85.28"}
+{"id": "bieu:852910#1", "text": "- Ăng-ten và bộ phản xạ của ăng ten; các bộ phận sử dụng kèm:"}
+{"id": "bieu:8529102#1", "text": "- - Chảo phản xạ của ăng ten parabol sử dụng cho hệ phát trực tiếp đa phương tiện và các bộ phận của chúng:"}
+{"id": "bieu:85291021#1", "text": "- - - Dùng cho máy thu truyền hình"}
+{"id": "bieu:85291029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85291030#1", "text": "- - Ăng ten vệ tinh, ăng ten lưỡng cực và các loại ăng ten roi (rabbit antennae) sử dụng cho máy thu hình hoặc máy thu thanh"}
+{"id": "bieu:85291040#1", "text": "- - Bộ lọc và tách tín hiệu ăng ten"}
+{"id": "bieu:85291060#1", "text": "- - Loa hoặc phễu tiếp sóng (ống dẫn sóng)"}
+{"id": "bieu:8529109#1", "text": "- - Loại khác:"}
+{"id": "bieu:85291093#1", "text": "- - - Loại dùng với thiết bị truyền dẫn để phát sóng vô tuyến"}
+{"id": "bieu:85291094#1", "text": "- - - Loại dùng với thiết bị truyền dẫn truyền hình"}
+{"id": "bieu:85291099#1", "text": "- - - Loại khác"}
+{"id": "bieu:852990#1", "text": "- Loại khác:"}
+{"id": "bieu:85299020#1", "text": "- - Dùng cho bộ giải mã"}
+{"id": "bieu:85299040#1", "text": "- - Dùng cho máy camera số hoặc camera ghi hình ảnh"}
+{"id": "bieu:8529905#1", "text": "- - Tấm mạch in khác, đã lắp ráp:"}
+{"id": "bieu:85299051#1", "text": "- - - Dùng cho hàng hóa thuộc phân nhóm 8525.50 hoặc 8525.60"}
+{"id": "bieu:85299052#1", "text": "- - - Dùng cho hàng hóa thuộc phân nhóm 8527.13, 8527.19, 8527.21, 8527.29, 8527.91 hoặc 8527.99"}
+{"id": "bieu:8529905:td1#1", "text": "- - - Dùng cho hàng hóa thuộc nhóm 85.28:"}
+{"id": "bieu:85299053#1", "text": "- - - - Dùng cho màn hình dẹt"}
+{"id": "bieu:85299054#1", "text": "- - - - Loại khác, dùng cho máy thu truyền hình"}
+{"id": "bieu:85299055#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85299059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8529909#1", "text": "- - Loại khác:"}
+{"id": "bieu:85299091#1", "text": "- - - Dùng cho máy thu truyền hình"}
+{"id": "bieu:85299094#1", "text": "- - - Loại khác, dùng cho màn hình dẹt"}
+{"id": "bieu:85299099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8530#1", "text": "Thiết bị điện phát tín hiệu thông tin, bảo đảm an toàn hoặc điều khiển giao thông, dùng cho đường sắt, đường tàu điện, đường bộ, đường thủy nội địa, điểm dừng đỗ, cảng hoặc sân bay (trừ loại thuộc nhóm 86.08)"}
+{"id": "bieu:853010#1", "text": "- Thiết bị dùng cho đường sắt hoặc đường tàu điện"}
+{"id": "bieu:85301000#1", "text": "- Thiết bị dùng cho đường sắt hoặc đường tàu điện"}
+{"id": "bieu:853080#1", "text": "- Thiết bị khác"}
+{"id": "bieu:85308000#1", "text": "- Thiết bị khác"}
+{"id": "bieu:853090#1", "text": "- Bộ phận"}
+{"id": "bieu:85309000#1", "text": "- Bộ phận"}
+{"id": "bieu:8531#1", "text": "Thiết bị báo hiệu bằng âm thanh hoặc hình ảnh (ví dụ, chuông, còi báo, bảng chỉ báo, báo động chống trộm hoặc báo cháy), trừ các thiết bị thuộc nhóm 85.12 hoặc 85.30"}
+{"id": "bieu:853110#1", "text": "- Báo động chống trộm hoặc báo cháy và các thiết bị tương tự:"}
+{"id": "bieu:85311010#1", "text": "- - Báo trộm"}
+{"id": "bieu:85311020#1", "text": "- - Báo cháy"}
+{"id": "bieu:85311030#1", "text": "- - Báo khói; chuông báo động cá nhân bỏ túi (còi rú)"}
+{"id": "bieu:85311090#1", "text": "- - Loại khác"}
+{"id": "bieu:853120#1", "text": "- Bảng chỉ báo có gắn màn hình tinh thể lỏng (LCD) hoặc đi-ốt phát quang (LED)"}
+{"id": "bieu:85312000#1", "text": "- Bảng chỉ báo có gắn màn hình tinh thể lỏng (LCD) hoặc đi-ốt phát quang (LED)"}
+{"id": "bieu:853180#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:8531801#1", "text": "- - Chuông điện tử và các thiết bị báo hiệu bằng âm thanh khác:"}
+{"id": "bieu:85318011#1", "text": "- - - Chuông cửa và các thiết bị báo hiệu bằng âm thanh khác dùng cho cửa"}
+{"id": "bieu:85318019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8531802#1", "text": "- - Màn hình dẹt (kể cả loại công nghệ quang điện tử, plasma và công nghệ khác):"}
+{"id": "bieu:85318021#1", "text": "- - - Màn hình sử dụng huỳnh quang chân không"}
+{"id": "bieu:85318029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85318090#1", "text": "- - Loại khác"}
+{"id": "bieu:853190#1", "text": "- Bộ phận:"}
+{"id": "bieu:85319010#1", "text": "- - Bộ phận kể cả mạch in đã lắp ráp của phân nhóm 8531.20, 8531.80.21 hoặc 8531.80.29"}
+{"id": "bieu:85319020#1", "text": "- - Của chuông cửa hoặc các thiết bị báo hiệu bằng âm thanh khác dùng cho cửa"}
+{"id": "bieu:85319030#1", "text": "- - Của chuông hoặc các thiết bị báo hiệu bằng âm thanh khác"}
+{"id": "bieu:85319090#1", "text": "- - Loại khác"}
+{"id": "bieu:8532#1", "text": "Tụ điện, loại có điện dung cố định, biến đổi hoặc điều chỉnh được (theo mức định trước)"}
+{"id": "bieu:853210#1", "text": "- Tụ điện cố định được thiết kế dùng trong mạch có tần số 50/60 Hz và có giới hạn công suất phản kháng cho phép không dưới 0,5 kvar (tụ nguồn)"}
+{"id": "bieu:85321000#1", "text": "- Tụ điện cố định được thiết kế dùng trong mạch có tần số 50/60 Hz và có giới hạn công suất phản kháng cho phép không dưới 0,5 kvar (tụ nguồn)"}
+{"id": "bieu:85322#1", "text": "- Tụ điện cố định khác:"}
+{"id": "bieu:853221#1", "text": "- - Tụ tantan (tantalum)"}
+{"id": "bieu:85322100#1", "text": "- - Tụ tantan (tantalum)"}
+{"id": "bieu:853222#1", "text": "- - Tụ nhôm"}
+{"id": "bieu:85322200#1", "text": "- - Tụ nhôm"}
+{"id": "bieu:853223#1", "text": "- - Tụ gốm, một lớp"}
+{"id": "bieu:85322300#1", "text": "- - Tụ gốm, một lớp"}
+{"id": "bieu:853224#1", "text": "- - Tụ gốm, nhiều lớp"}
+{"id": "bieu:85322400#1", "text": "- - Tụ gốm, nhiều lớp"}
+{"id": "bieu:853225#1", "text": "- - Tụ giấy hoặc plastic"}
+{"id": "bieu:85322500#1", "text": "- - Tụ giấy hoặc plastic"}
+{"id": "bieu:853229#1", "text": "- - Loại khác"}
+{"id": "bieu:85322900#1", "text": "- - Loại khác"}
+{"id": "bieu:853230#1", "text": "- Tụ điện biến đổi hoặc tụ điện điều chỉnh được (theo mức định trước)"}
+{"id": "bieu:85323000#1", "text": "- Tụ điện biến đổi hoặc tụ điện điều chỉnh được (theo mức định trước)"}
+{"id": "bieu:853290#1", "text": "- Bộ phận"}
+{"id": "bieu:85329000#1", "text": "- Bộ phận"}
+{"id": "bieu:8533#1", "text": "Điện trở (kể cả biến trở và chiết áp), trừ điện trở nung nóng"}
+{"id": "bieu:853310#1", "text": "- Điện trở than cố định, dạng kết hợp hoặc dạng màng:"}
+{"id": "bieu:85331010#1", "text": "- - Điện trở dán"}
+{"id": "bieu:85331090#1", "text": "- - Loại khác"}
+{"id": "bieu:85332#1", "text": "- Điện trở cố định khác:"}
+{"id": "bieu:853321#1", "text": "- - Có công suất danh định không quá 20 W"}
+{"id": "bieu:85332100#1", "text": "- - Có công suất danh định không quá 20 W"}
+{"id": "bieu:853329#1", "text": "- - Loại khác"}
+{"id": "bieu:85332900#1", "text": "- - Loại khác"}
+{"id": "bieu:85333#1", "text": "- Điện trở biến đổi kiểu dây quấn, kể cả biến trở và chiết áp:"}
+{"id": "bieu:853331#1", "text": "- - Có công suất danh định không quá 20 W"}
+{"id": "bieu:85333100#1", "text": "- - Có công suất danh định không quá 20 W"}
+{"id": "bieu:853339#1", "text": "- - Loại khác"}
+{"id": "bieu:85333900#1", "text": "- - Loại khác"}
+{"id": "bieu:853340#1", "text": "- Điện trở biến đổi khác, kể cả biến trở và chiết áp"}
+{"id": "bieu:85334000#1", "text": "- Điện trở biến đổi khác, kể cả biến trở và chiết áp"}
+{"id": "bieu:853390#1", "text": "- Bộ phận"}
+{"id": "bieu:85339000#1", "text": "- Bộ phận"}
+{"id": "bieu:8534#1", "text": "Mạch in"}
+{"id": "bieu:853400#1", "text": "Mạch in"}
+{"id": "bieu:85340010#1", "text": "- Một mặt"}
+{"id": "bieu:85340020#1", "text": "- Hai mặt"}
+{"id": "bieu:85340030#1", "text": "- Nhiều lớp"}
+{"id": "bieu:85340090#1", "text": "- Loại khác"}
+{"id": "bieu:8535#1", "text": "Thiết bị điện để đóng ngắt mạch hoặc bảo vệ mạch điện, hoặc dùng để đấu nối hoặc lắp trong mạch điện (ví dụ, cầu dao, công tắc, cầu chì, bộ chống sét, bộ khống chế điện áp, bộ triệt xung điện, phích cắm và đầu nối khác, hộp đấu nối), dùng cho điện áp trên 1.000 V"}
+{"id": "bieu:853510#1", "text": "- Cầu chì"}
+{"id": "bieu:85351000#1", "text": "- Cầu chì"}
+{"id": "bieu:85352#1", "text": "- Bộ ngắt mạch tự động:"}
+{"id": "bieu:853521#1", "text": "- - Có điện áp dưới 72,5 kV:"}
+{"id": "bieu:85352110#1", "text": "- - - Loại hộp đúc"}
+{"id": "bieu:85352120#1", "text": "- - - Bộ ngắt mạch chống dòng rò tiếp (chạm) đất ELCB"}
+{"id": "bieu:85352190#1", "text": "- - - Loại khác"}
+{"id": "bieu:853529#1", "text": "- - Loại khác:"}
+{"id": "bieu:85352910#1", "text": "- - - Bộ ngắt mạch chống dòng rò tiếp (chạm) đất ELCB"}
+{"id": "bieu:85352990#1", "text": "- - - Loại khác"}
+{"id": "bieu:853530#1", "text": "- Cầu dao cách ly và thiết bị đóng - ngắt điện:"}
+{"id": "bieu:8535301#1", "text": "- - Dùng cho điện áp trên 1 kV nhưng không quá 40 kV:"}
+{"id": "bieu:85353011#1", "text": "- - - Thiết bị ngắt có điện áp dưới 36 kV"}
+{"id": "bieu:85353019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85353020#1", "text": "- - Dùng cho điện áp từ 66 kV trở lên"}
+{"id": "bieu:85353090#1", "text": "- - Loại khác"}
+{"id": "bieu:853540#1", "text": "- Bộ chống sét, bộ khống chế điện áp và bộ triệt xung điện"}
+{"id": "bieu:85354000#1", "text": "- Bộ chống sét, bộ khống chế điện áp và bộ triệt xung điện"}
+{"id": "bieu:853590#1", "text": "- Loại khác:"}
+{"id": "bieu:85359010#1", "text": "- - Đầu nối đã lắp ráp và bộ chuyển đổi theo nấc dùng cho máy biến áp phân phối hoặc biến áp nguồn (SEN)"}
+{"id": "bieu:85359020#1", "text": "- - Công tắc đảo chiều (change-over switches) loại dùng khởi động động cơ điện"}
+{"id": "bieu:85359090#1", "text": "- - Loại khác"}
+{"id": "bieu:8536#1", "text": "Thiết bị điện để đóng ngắt mạch hoặc bảo vệ mạch điện, hoặc dùng để đấu nối hoặc lắp trong mạch điện (ví dụ, cầu dao, rơ le, công tắc, chi tiết đóng ngắt mạch, cầu chì, bộ triệt xung điện, phích cắm, ổ cắm, đui đèn và các đầu nối khác, hộp đấu nối), dùng cho điện áp không quá 1.000V; đầu nối dùng cho sợi quang, bó sợi quang hoặc cáp quang"}
+{"id": "bieu:853610#1", "text": "- Cầu chì:"}
+{"id": "bieu:8536101#1", "text": "- - Cầu chì nhiệt; cầu chì thủy tinh:"}
+{"id": "bieu:85361011#1", "text": "- - - Thích hợp dùng cho quạt điện"}
+{"id": "bieu:85361012#1", "text": "- - - Loại khác, dòng điện dưới 16 A"}
+{"id": "bieu:85361013#1", "text": "- - - Khối cầu chì, loại sử dụng cho xe có động cơ (SEN)"}
+{"id": "bieu:85361019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8536109#1", "text": "- - Loại khác:"}
+{"id": "bieu:85361091#1", "text": "- - - Thích hợp dùng cho quạt điện"}
+{"id": "bieu:85361092#1", "text": "- - - Loại khác, dòng điện dưới 16 A"}
+{"id": "bieu:85361093#1", "text": "- - - Khối cầu chì, loại sử dụng cho xe có động cơ (SEN)"}
+{"id": "bieu:85361099#1", "text": "- - - Loại khác"}
+{"id": "bieu:853620#1", "text": "- Bộ ngắt mạch tự động:"}
+{"id": "bieu:8536201#1", "text": "- - Loại hộp đúc:"}
+{"id": "bieu:85362011#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85362012#1", "text": "- - - Dòng điện từ 16 A trở lên nhưng không quá 32 A"}
+{"id": "bieu:85362013#1", "text": "- - - Dòng điện trên 32 A nhưng không quá 1.000 A"}
+{"id": "bieu:85362019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85362020#1", "text": "- - Để lắp ghép với thiết bị nhiệt điện gia dụng thuộc nhóm 85.16"}
+{"id": "bieu:8536209#1", "text": "- - Loại khác:"}
+{"id": "bieu:85362091#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85362099#1", "text": "- - - Loại khác"}
+{"id": "bieu:853630#1", "text": "- Thiết bị bảo vệ mạch điện khác:"}
+{"id": "bieu:85363010#1", "text": "- - Bộ chống sét"}
+{"id": "bieu:85363020#1", "text": "- - Loại sử dụng trong các thiết bị sóng vô tuyến hoặc quạt điện"}
+{"id": "bieu:85363090#1", "text": "- - Loại khác"}
+{"id": "bieu:85364#1", "text": "- Rơ le:"}
+{"id": "bieu:853641#1", "text": "- - Dùng cho điện áp không quá 60 V:"}
+{"id": "bieu:85364110#1", "text": "- - - Rơ le kỹ thuật số"}
+{"id": "bieu:85364120#1", "text": "- - - Của loại sử dụng trong các thiết bị sóng vô tuyến"}
+{"id": "bieu:85364130#1", "text": "- - - Của loại sử dụng cho quạt điện"}
+{"id": "bieu:85364140#1", "text": "- - - Loại khác, dòng điện dưới 16 A"}
+{"id": "bieu:8536419#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85364191#1", "text": "- - - - Rơ le bán dẫn hoặc rơ le điện từ, điện áp không quá 28 V"}
+{"id": "bieu:85364199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:853649#1", "text": "- - Loại khác:"}
+{"id": "bieu:85364910#1", "text": "- - - Rơ le kỹ thuật số"}
+{"id": "bieu:85364990#1", "text": "- - - Loại khác"}
+{"id": "bieu:853650#1", "text": "- Thiết bị đóng ngắt mạch khác:"}
+{"id": "bieu:85365020#1", "text": "- - Loại tự động ngắt mạch khi có hiện tượng rò điện và quá tải"}
+{"id": "bieu:8536503#1", "text": "- - Loại ngắt mạch khi có sốc dòng điện cao (SEN); loại đảo mạch dùng cho bếp và bếp có lò nướng(SEN); công tắc micro; công tắc nguồn cho máy thu truyền hình hoặc thu sóng vô tuyến; công tắc cho quạt điện; công tắc xoay, công tắc trượt, công tắc bập bênh và công tắc từ cho máy điều hòa không khí:"}
+{"id": "bieu:85365032#1", "text": "- - - Của loại thích hợp dùng cho quạt điện hoặc thiết bị sóng vô tuyến"}
+{"id": "bieu:85365033#1", "text": "- - - Loại khác, dùng cho dòng điện danh định dưới 16 A"}
+{"id": "bieu:85365039#1", "text": "- - - Loại khác"}
+{"id": "bieu:85365040#1", "text": "- - Công tắc mini thích hợp dùng cho nồi cơm điện hoặc lò nướng (toaster ovens)"}
+{"id": "bieu:8536505#1", "text": "- - Công tắc điện tử dùng cho mạch xoay chiều gồm mạch vào và mạch ra kết nối điều khiển bằng quang học (công tắc dùng cho mạch xoay chiều điều khiển bằng thyristor); công tắc điện tử, kể cả công tắc bảo vệ quá nhiệt điện tử gồm một tranzito và một chip logic (công nghệ chip-on-chip) dùng cho điện áp không quá 1.000 V; công tắc điện cơ bật nhanh dùng cho dòng điện không quá 11 A:"}
+{"id": "bieu:85365051#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85365059#1", "text": "- - - Loại khác"}
+{"id": "bieu:8536506#1", "text": "- - Loại khác, loại đóng ngắt mạch dùng trong mạng điện gia dụng điện áp không quá 500 V và giới hạn dòng danh định không quá 20 A:"}
+{"id": "bieu:85365061#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85365069#1", "text": "- - - Loại khác"}
+{"id": "bieu:8536509#1", "text": "- - Loại khác:"}
+{"id": "bieu:85365095#1", "text": "- - - Công tắc đảo chiều (change-over switches) loại dùng khởi động động cơ điện; thiết bị đóng cắt có cầu chì (fuse switches)"}
+{"id": "bieu:85365096#1", "text": "- - - Loại khác, dòng điện dưới 16 A"}
+{"id": "bieu:85365099#1", "text": "- - - Loại khác"}
+{"id": "bieu:85366#1", "text": "- Đui đèn, phích cắm và ổ cắm:"}
+{"id": "bieu:853661#1", "text": "- - Đui đèn:"}
+{"id": "bieu:8536611#1", "text": "- - - Dùng cho đèn com-pắc hoặc đèn halogen:"}
+{"id": "bieu:85366111#1", "text": "- - - - Dòng điện dưới 16 A"}
+{"id": "bieu:85366119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8536619#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85366191#1", "text": "- - - - Dòng điện dưới 16 A"}
+{"id": "bieu:85366199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:853669#1", "text": "- - Loại khác:"}
+{"id": "bieu:85366910#1", "text": "- - - Phích cắm điện thoại"}
+{"id": "bieu:8536692#1", "text": "- - - Đầu cắm tín hiệu hình/tiếng và đầu cắm ống đèn tia ca-tốt dùng cho máy thu hình hoặc máy thu thanh:"}
+{"id": "bieu:85366923#1", "text": "- - - - Dòng điện không quá 1,5 A"}
+{"id": "bieu:85366924#1", "text": "- - - - Dòng điện trên 1,5 A nhưng dưới 16 A"}
+{"id": "bieu:85366929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8536693#1", "text": "- - - Đầu cắm và phích cắm cho cáp đồng trục và mạch in:"}
+{"id": "bieu:85366932#1", "text": "- - - - Dòng điện dưới 16 A"}
+{"id": "bieu:85366939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8536699#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85366992#1", "text": "- - - - Dòng điện dưới 16 A"}
+{"id": "bieu:85366999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:853670#1", "text": "- Đầu nối dùng cho sợi quang, bó sợi quang hoặc cáp quang:"}
+{"id": "bieu:85367010#1", "text": "- - Bằng gốm"}
+{"id": "bieu:85367020#1", "text": "- - Bằng đồng"}
+{"id": "bieu:85367090#1", "text": "- - Loại khác"}
+{"id": "bieu:853690#1", "text": "- Thiết bị khác:"}
+{"id": "bieu:8536901#1", "text": "- - Đầu nối và các bộ phận dùng để nối cho dây dẫn và cáp; đầu dò tiếp xúc dùng cho tấm wafer:"}
+{"id": "bieu:85369012#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85369019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8536902#1", "text": "- - Hộp đấu nối:"}
+{"id": "bieu:85369022#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85369029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8536903#1", "text": "- - Đầu nối cáp gồm một phích cắm kiểu giắc, đầu cuối có hoặc không có chân cắm, đầu nối, hoặc bộ thích ứng (adaptor) sử dụng cho cáp đồng trục:"}
+{"id": "bieu:85369032#1", "text": "- - - Dòng điện dưới 16 A"}
+{"id": "bieu:85369039#1", "text": "- - - Loại khác"}
+{"id": "bieu:85369040#1", "text": "- - Kẹp pin dùng cho xe có động cơ thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.11"}
+{"id": "bieu:8536909#1", "text": "- - Loại khác:"}
+{"id": "bieu:8536909:td1#1", "text": "- - - Dòng điện dưới 16 A:"}
+{"id": "bieu:85369093#1", "text": "- - - - Phiến đầu nối và khối đấu nối cáp điện thoại"}
+{"id": "bieu:85369094#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85369099#1", "text": "- - - Loại khác"}
+{"id": "bieu:8537#1", "text": "Bảng, panel, giá đỡ, bàn, tủ và các loại hộp và đế khác, được lắp với hai hoặc nhiều thiết bị thuộc nhóm 85.35 hoặc 85.36, dùng để điều khiển hoặc phân phối điện, kể cả các loại trên có lắp các dụng cụ hoặc thiết bị thuộc Chương 90, và các thiết bị điều khiển số, trừ các thiết bị chuyển mạch thuộc nhóm 85.17"}
+{"id": "bieu:853710#1", "text": "- Dùng cho điện áp không quá 1.000 V:"}
+{"id": "bieu:8537101#1", "text": "- - Bảng chuyển mạch và bảng điều khiển:"}
+{"id": "bieu:85371011#1", "text": "- - - Bảng điều khiển của loại thích hợp sử dụng cho hệ thống điều khiển phân tán"}
+{"id": "bieu:85371012#1", "text": "- - - Bảng điều khiển có trang bị bộ xử lý lập trình (SEN)"}
+{"id": "bieu:85371013#1", "text": "- - - Bảng điều khiển khác của loại thích hợp dùng cho hàng hóa của nhóm 84.15, 84.18, 84.50, 85.08, 85.09 hoặc 85.16 (SEN)"}
+{"id": "bieu:85371019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85371020#1", "text": "- - Bảng phân phối (gồm cả panel đỡ và tấm đỡ phẳng) chỉ dùng hoặc chủ yếu dùng với các hàng hóa thuộc nhóm 84.71, 85.17 hoặc 85.25"}
+{"id": "bieu:85371030#1", "text": "- - Bộ điều khiển logic có khả năng lập trình cho máy tự động để dịch chuyển, xử lý và kẹp giữ khuôn cho thiết bị bán dẫn"}
+{"id": "bieu:85371040#1", "text": "- - Bộ điều khiển động cơ có điện áp đầu ra từ 24V đến 120VDC và có cường độ dòng điện từ 300A đến 500A"}
+{"id": "bieu:8537109#1", "text": "- - Loại khác:"}
+{"id": "bieu:85371091#1", "text": "- - - Loại sử dụng trong các thiết bị sóng vô tuyến hoặc quạt điện"}
+{"id": "bieu:85371092#1", "text": "- - - Loại phù hợp sử dụng cho hệ thống điều khiển phân tán"}
+{"id": "bieu:85371099#1", "text": "- - - Loại khác"}
+{"id": "bieu:853720#1", "text": "- Dùng cho điện áp trên 1.000 V:"}
+{"id": "bieu:8537201#1", "text": "- - Bảng chuyển mạch:"}
+{"id": "bieu:85372011#1", "text": "- - - Gắn với thiết bị điện để ngắt, nối hoặc bảo vệ mạch điện có điện áp từ 66 kV trở lên"}
+{"id": "bieu:85372019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8537202#1", "text": "- - Bảng điều khiển:"}
+{"id": "bieu:85372021#1", "text": "- - - Gắn với thiết bị điện để ngắt, nối hoặc bảo vệ mạch điện có điện áp từ 66 kV trở lên"}
+{"id": "bieu:85372029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85372090#1", "text": "- - Loại khác"}
+{"id": "bieu:8538#1", "text": "Bộ phận chỉ dùng hoặc chủ yếu dùng với các thiết bị thuộc nhóm 85.35, 85.36 hoặc 85.37."}
+{"id": "bieu:853810#1", "text": "- Bảng, panel, giá đỡ, bàn, tủ và các loại hộp và đế khác dùng cho các mặt hàng thuộc nhóm 85.37, chưa được lắp đặt các thiết bị của chúng:"}
+{"id": "bieu:8538101#1", "text": "- - Dùng cho điện áp không quá 1.000 V:"}
+{"id": "bieu:85381011#1", "text": "- - - Bộ phận của bộ điều khiển logic có khả năng lập trình cho máy tự động để dịch chuyển, xử lý và kẹp giữ khuôn cho thiết bị bán dẫn"}
+{"id": "bieu:85381012#1", "text": "- - - Của loại sử dụng trong các thiết bị sóng vô tuyến"}
+{"id": "bieu:85381019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8538102#1", "text": "- - Dùng cho điện áp trên 1.000 V:"}
+{"id": "bieu:85381021#1", "text": "- - - Bộ phận của bộ điều khiển logic có khả năng lập trình cho máy tự động để dịch chuyển, xử lý và kẹp giữ khuôn cho thiết bị bán dẫn"}
+{"id": "bieu:85381022#1", "text": "- - - Của loại sử dụng trong các thiết bị sóng vô tuyến"}
+{"id": "bieu:85381029#1", "text": "- - - Loại khác"}
+{"id": "bieu:853890#1", "text": "- Loại khác:"}
+{"id": "bieu:8538901#1", "text": "- - Dùng cho điện áp không quá 1.000 V:"}
+{"id": "bieu:85389011#1", "text": "- - - Bộ phận của hàng hóa thuộc phân nhóm 8536.69.10, 8536.90.12 hoặc 8536.90.19"}
+{"id": "bieu:85389012#1", "text": "- - - Bộ phận của hàng hóa thuộc phân nhóm 8536.50.51, 8536.50.59, 8536.69.32 hoặc 8536.69.39"}
+{"id": "bieu:85389013#1", "text": "- - - Bộ phận của hàng hóa thuộc phân nhóm 8537.10.20"}
+{"id": "bieu:85389019#1", "text": "- - - Loại khác"}
+{"id": "bieu:85389020#1", "text": "- - Điện áp trên 1.000 V"}
+{"id": "bieu:8539#1", "text": "Bóng đèn dây tóc hoặc bóng đèn phóng điện, kể cả đèn pha gắn kín và bóng đèn tia cực tím hoặc tia hồng ngoại; bóng đèn hồ quang; nguồn sáng đi-ốt phát quang (LED)"}
+{"id": "bieu:853910#1", "text": "- Đèn pha gắn kín (sealed beam lamp units):"}
+{"id": "bieu:85391010#1", "text": "- - Dùng cho xe có động cơ thuộc Chương 87"}
+{"id": "bieu:85391090#1", "text": "- - Loại khác"}
+{"id": "bieu:85392#1", "text": "- Các loại bóng đèn dây tóc khác, trừ bóng đèn tia cực tím hoặc tia hồng ngoại:"}
+{"id": "bieu:853921#1", "text": "- - Bóng đèn ha-lo-gien vonfram:"}
+{"id": "bieu:85392120#1", "text": "- - - Dùng cho thiết bị y tế"}
+{"id": "bieu:85392130#1", "text": "- - - Dùng cho xe có động cơ"}
+{"id": "bieu:85392140#1", "text": "- - - Bóng đèn phản xạ khác"}
+{"id": "bieu:85392190#1", "text": "- - - Loại khác"}
+{"id": "bieu:853922#1", "text": "- - Loại khác, có công suất không quá 200 W và điện áp trên 100 V:"}
+{"id": "bieu:85392220#1", "text": "- - - Dùng cho thiết bị y tế"}
+{"id": "bieu:8539223#1", "text": "- - - Bóng đèn phản xạ khác:"}
+{"id": "bieu:85392231#1", "text": "- - - - Loại dùng trong chiếu sáng trang trí, công suất không quá 60 W"}
+{"id": "bieu:85392232#1", "text": "- - - - Loại dùng trong chiếu sáng trang trí, công suất trên 60 W"}
+{"id": "bieu:85392233#1", "text": "- - - - Loại khác, dùng cho chiếu sáng gia dụng"}
+{"id": "bieu:85392239#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8539229#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85392291#1", "text": "- - - - Loại dùng trong chiếu sáng trang trí, công suất không quá 60 W"}
+{"id": "bieu:85392293#1", "text": "- - - - Loại khác, dùng cho chiếu sáng gia dụng"}
+{"id": "bieu:85392299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:853929#1", "text": "- - Loại khác:"}
+{"id": "bieu:85392910#1", "text": "- - - Dùng cho thiết bị y tế"}
+{"id": "bieu:85392920#1", "text": "- - - Dùng cho xe có động cơ"}
+{"id": "bieu:85392930#1", "text": "- - - Bóng đèn phản xạ khác"}
+{"id": "bieu:8539294#1", "text": "- - - Bóng đèn flash; bóng đèn hiệu cỡ nhỏ, danh định đến 2,25 V:"}
+{"id": "bieu:85392941#1", "text": "- - - - Loại thích hợp dùng cho thiết bị y tế"}
+{"id": "bieu:85392949#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85392950#1", "text": "- - - Loại khác, có công suất trên 200 W nhưng không quá 300 W và điện áp trên 100 V"}
+{"id": "bieu:85392960#1", "text": "- - - Loại khác, có công suất không quá 200 W và điện áp không quá 100 V"}
+{"id": "bieu:85392990#1", "text": "- - - Loại khác"}
+{"id": "bieu:85393#1", "text": "- Bóng đèn phóng, trừ đèn tia cực tím:"}
+{"id": "bieu:853931#1", "text": "- - Bóng đèn huỳnh quang, ca-tốt nóng:"}
+{"id": "bieu:85393110#1", "text": "- - - Ống huỳnh quang dùng cho đèn huỳnh quang com-pắc"}
+{"id": "bieu:85393120#1", "text": "- - - Loại khác, dạng ống thẳng dùng cho đèn huỳnh quang khác"}
+{"id": "bieu:85393130#1", "text": "- - - Bóng đèn huỳnh quang com-pắc đã có chấn lưu lắp liền (SEN)"}
+{"id": "bieu:85393190#1", "text": "- - - Loại khác"}
+{"id": "bieu:853932#1", "text": "- - Bóng đèn hơi thủy ngân hoặc natri; bóng đèn ha-lo-gien kim loại"}
+{"id": "bieu:85393200#1", "text": "- - Bóng đèn hơi thủy ngân hoặc natri; bóng đèn ha-lo-gien kim loại"}
+{"id": "bieu:853939#1", "text": "- - Loại khác:"}
+{"id": "bieu:85393910#1", "text": "- - - Ống huỳnh quang dùng cho đèn huỳnh quang com-pắc"}
+{"id": "bieu:85393920#1", "text": "- - - Bóng đèn huỳnh quang ca-tốt lạnh (CCFLs) để chiếu sáng từ phía sau của màn hình dẹt"}
+{"id": "bieu:85393940#1", "text": "- - - Bóng đèn huỳnh quang ca-tốt lạnh khác"}
+{"id": "bieu:85393990#1", "text": "- - - Loại khác"}
+{"id": "bieu:85394#1", "text": "- Bóng đèn tia cực tím hoặc bóng đèn tia hồng ngoại; bóng đèn hồ quang:"}
+{"id": "bieu:853941#1", "text": "- - Bóng đèn hồ quang"}
+{"id": "bieu:85394100#1", "text": "- - Bóng đèn hồ quang"}
+{"id": "bieu:853949#1", "text": "- - Loại khác"}
+{"id": "bieu:85394900#1", "text": "- - Loại khác"}
+{"id": "bieu:85395#1", "text": "- Nguồn sáng đi-ốt phát quang (LED):"}
+{"id": "bieu:853951#1", "text": "- - Mô-đun đi-ốt phát quang (LED)"}
+{"id": "bieu:85395100#1", "text": "- - Mô-đun đi-ốt phát quang (LED)"}
+{"id": "bieu:853952#1", "text": "- - Bóng đèn đi-ốt phát quang (LED):"}
+{"id": "bieu:85395210#1", "text": "- - - Loại đầu đèn ren xoáy"}
+{"id": "bieu:85395290#1", "text": "- - - Loại khác"}
+{"id": "bieu:853990#1", "text": "- Bộ phận:"}
+{"id": "bieu:85399010#1", "text": "- - Nắp bịt nhôm dùng cho bóng đèn huỳnh quang; đui xoáy nhôm dùng cho bóng đèn dây tóc"}
+{"id": "bieu:85399020#1", "text": "- - Loại khác, dùng cho đèn của xe có động cơ"}
+{"id": "bieu:85399030#1", "text": "- - Loại khác, của phân nhóm 8539.51.00"}
+{"id": "bieu:85399090#1", "text": "- - Loại khác"}
+{"id": "bieu:8540#1", "text": "Đèn điện tử và ống điện tử dùng nhiệt điện tử, ca-tốt lạnh hoặc ca-tốt quang điện (ví dụ, đèn điện tử và ống đèn chân không hoặc nạp khí hoặc hơi, đèn và ống điện tử chỉnh lưu hồ quang thủy ngân, ống điện tử dùng tia ca-tốt, ống điện tử camera truyền hình)"}
+{"id": "bieu:85401#1", "text": "- Ống đèn hình vô tuyến dùng tia ca-tốt, kể cả ống đèn hình của màn hình video dùng tia ca-tốt:"}
+{"id": "bieu:854011#1", "text": "- - Loại màu"}
+{"id": "bieu:85401100#1", "text": "- - Loại màu"}
+{"id": "bieu:854012#1", "text": "- - Loại đơn sắc"}
+{"id": "bieu:85401200#1", "text": "- - Loại đơn sắc"}
+{"id": "bieu:854020#1", "text": "- Ống camera truyền hình; bộ chuyển đổi hình ảnh và bộ tăng cường hình ảnh; ống đèn ca-tốt quang điện khác"}
+{"id": "bieu:85402000#1", "text": "- Ống camera truyền hình; bộ chuyển đổi hình ảnh và bộ tăng cường hình ảnh; ống đèn ca-tốt quang điện khác"}
+{"id": "bieu:854040#1", "text": "- Ống hiển thị dữ liệu/đồ họa, đơn sắc; ống hiển thị/đồ họa, loại màu, với điểm lân quang có bước nhỏ hơn 0,4 mm:"}
+{"id": "bieu:85404010#1", "text": "- - Ống hiển thị dữ liệu/đồ họa, loại màu, của loại dùng cho hàng hóa thuộc nhóm 85.25"}
+{"id": "bieu:85404090#1", "text": "- - Loại khác"}
+{"id": "bieu:854060#1", "text": "- Ống tia ca-tốt khác"}
+{"id": "bieu:85406000#1", "text": "- Ống tia ca-tốt khác"}
+{"id": "bieu:85407#1", "text": "- Ống đèn vi sóng (ví dụ, magnetrons, klystrons, ống đèn sóng lan truyền, carcinotrons), trừ ống đèn điều khiển lưới:"}
+{"id": "bieu:854071#1", "text": "- - Magnetrons"}
+{"id": "bieu:85407100#1", "text": "- - Magnetrons"}
+{"id": "bieu:854079#1", "text": "- - Loại khác"}
+{"id": "bieu:85407900#1", "text": "- - Loại khác"}
+{"id": "bieu:85408#1", "text": "- Đèn điện tử và ống điện tử khác:"}
+{"id": "bieu:854081#1", "text": "- - Đèn điện tử và ống điện tử của máy thu hoặc máy khuếch đại"}
+{"id": "bieu:85408100#1", "text": "- - Đèn điện tử và ống điện tử của máy thu hoặc máy khuếch đại"}
+{"id": "bieu:854089#1", "text": "- - Loại khác"}
+{"id": "bieu:85408900#1", "text": "- - Loại khác"}
+{"id": "bieu:85409#1", "text": "- Bộ phận:"}
+{"id": "bieu:854091#1", "text": "- - Của ống đèn tia ca-tốt"}
+{"id": "bieu:85409100#1", "text": "- - Của ống đèn tia ca-tốt"}
+{"id": "bieu:854099#1", "text": "- - Loại khác"}
+{"id": "bieu:85409900#1", "text": "- - Loại khác"}
+{"id": "bieu:8541#1", "text": "Thiết bị bán dẫn (ví dụ, đi-ốt, bóng bán dẫn (tranzito), bộ chuyển đổi dựa trên chất bán dẫn); thiết bị bán dẫn cảm quang, kể cả tế bào quang điện đã hoặc chưa lắp ráp thành các mảng mô-đun hoặc thành bảng; đi-ốt phát quang (LED), đã hoặc chưa lắp ráp với đi-ốt phát quang (LED) khác; tinh thể áp điện đã lắp ráp"}
+{"id": "bieu:854110#1", "text": "- Đi-ốt, trừ đi-ốt cảm quang hoặc đi-ốt phát quang (LED)"}
+{"id": "bieu:85411000#1", "text": "- Đi-ốt, trừ đi-ốt cảm quang hoặc đi-ốt phát quang (LED)"}
+{"id": "bieu:85412#1", "text": "- Tranzito, trừ tranzito cảm quang:"}
+{"id": "bieu:854121#1", "text": "- - Có tỷ lệ tiêu tán năng lượng dưới 1 W"}
+{"id": "bieu:85412100#1", "text": "- - Có tỷ lệ tiêu tán năng lượng dưới 1 W"}
+{"id": "bieu:854129#1", "text": "- - Loại khác"}
+{"id": "bieu:85412900#1", "text": "- - Loại khác"}
+{"id": "bieu:854130#1", "text": "- Thyristors, diacs và triacs, trừ thiết bị cảm quang"}
+{"id": "bieu:85413000#1", "text": "- Thyristors, diacs và triacs, trừ thiết bị cảm quang"}
+{"id": "bieu:85414#1", "text": "- Thiết bị bán dẫn cảm quang, kể cả tế bào quang điện đã hoặc chưa lắp ráp thành các mảng mô-đun hoặc thành bảng; đi-ốt phát quang (LED):"}
+{"id": "bieu:854141#1", "text": "- - Đi-ốt phát quang (LED)"}
+{"id": "bieu:85414100#1", "text": "- - Đi-ốt phát quang (LED)"}
+{"id": "bieu:854142#1", "text": "- - Tế bào quang điện chưa lắp ráp thành các mảng mô-đun hoặc thành bảng"}
+{"id": "bieu:85414200#1", "text": "- - Tế bào quang điện chưa lắp ráp thành các mảng mô-đun hoặc thành bảng"}
+{"id": "bieu:854143#1", "text": "- - Tế bào quang điện đã lắp ráp thành các mảng mô-đun hoặc thành bảng"}
+{"id": "bieu:85414300#1", "text": "- - Tế bào quang điện đã lắp ráp thành các mảng mô-đun hoặc thành bảng"}
+{"id": "bieu:854149#1", "text": "- - Loại khác"}
+{"id": "bieu:85414900#1", "text": "- - Loại khác"}
+{"id": "bieu:85415#1", "text": "- Thiết bị bán dẫn khác:"}
+{"id": "bieu:854151#1", "text": "- - Thiết bị chuyển đổi dựa trên chất bán dẫn"}
+{"id": "bieu:85415100#1", "text": "- - Thiết bị chuyển đổi dựa trên chất bán dẫn"}
+{"id": "bieu:854159#1", "text": "- - Loại khác"}
+{"id": "bieu:85415900#1", "text": "- - Loại khác"}
+{"id": "bieu:854160#1", "text": "- Tinh thể áp điện đã lắp ráp"}
+{"id": "bieu:85416000#1", "text": "- Tinh thể áp điện đã lắp ráp"}
+{"id": "bieu:854190#1", "text": "- Bộ phận"}
+{"id": "bieu:85419000#1", "text": "- Bộ phận"}
+{"id": "bieu:8542#1", "text": "Mạch điện tử tích hợp"}
+{"id": "bieu:85423#1", "text": "- Mạch điện tử tích hợp:"}
+{"id": "bieu:854231#1", "text": "- - Đơn vị xử lý và đơn vị điều khiển, có hoặc không kết hợp với bộ nhớ, bộ chuyển đổi, mạch logic, khuếch đại, đồng hồ thời gian và mạch định giờ, hoặc các mạch khác"}
+{"id": "bieu:85423100#1", "text": "- - Đơn vị xử lý và đơn vị điều khiển, có hoặc không kết hợp với bộ nhớ, bộ chuyển đổi, mạch logic, khuếch đại, đồng hồ thời gian và mạch định giờ, hoặc các mạch khác"}
+{"id": "bieu:854232#1", "text": "- - Bộ nhớ"}
+{"id": "bieu:85423200#1", "text": "- - Bộ nhớ"}
+{"id": "bieu:854233#1", "text": "- - Mạch khuếch đại"}
+{"id": "bieu:85423300#1", "text": "- - Mạch khuếch đại"}
+{"id": "bieu:854239#1", "text": "- - Loại khác"}
+{"id": "bieu:85423900#1", "text": "- - Loại khác"}
+{"id": "bieu:854290#1", "text": "- Bộ phận"}
+{"id": "bieu:85429000#1", "text": "- Bộ phận"}
+{"id": "bieu:8543#1", "text": "Máy và thiết bị điện, có chức năng riêng, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này"}
+{"id": "bieu:854310#1", "text": "- Máy gia tốc hạt"}
+{"id": "bieu:85431000#1", "text": "- Máy gia tốc hạt"}
+{"id": "bieu:854320#1", "text": "- Máy phát tín hiệu"}
+{"id": "bieu:85432000#1", "text": "- Máy phát tín hiệu"}
+{"id": "bieu:854330#1", "text": "- Máy và thiết bị dùng trong mạ điện, điện phân hoặc điện di:"}
+{"id": "bieu:85433020#1", "text": "- - Thiết bị xử lý ướt bằng phương pháp nhúng trong dung dịch hóa chất hoặc điện hóa, để tách hoặc không tách vật liệu gia công trên nền (tấm đế) của bản mạch PCB/PWBs(1)"}
+{"id": "bieu:8543309#1", "text": "- - Loại khác:"}
+{"id": "bieu:85433091#1", "text": "- - - Máy mạ điện và điện phân chỉ dùng hoặc chủ yếu dùng để sản xuất mạch in"}
+{"id": "bieu:85433099#1", "text": "- - - Loại khác"}
+{"id": "bieu:854340#1", "text": "- Thiết bị điện tử dùng cho thuốc lá điện tử và các thiết bị điện hóa hơi cá nhân tương tự"}
+{"id": "bieu:85434000#1", "text": "- Thiết bị điện tử dùng cho thuốc lá điện tử và các thiết bị điện hóa hơi cá nhân tương tự"}
+{"id": "bieu:854370#1", "text": "- Máy và thiết bị khác:"}
+{"id": "bieu:85437010#1", "text": "- - Máy cung cấp năng lượng cho hàng rào điện"}
+{"id": "bieu:8543702#1", "text": "- - Thiết bị điều khiển từ xa, trừ thiết bị điều khiển từ xa bằng sóng radio:"}
+{"id": "bieu:85437021#1", "text": "- - - Thiết bị điều khiển từ xa hồng ngoại không dây dùng cho máy chơi trò chơi điện tử video, trừ bộ điều khiển trò chơi thuộc nhóm 95.04"}
+{"id": "bieu:85437029#1", "text": "- - - Loại khác"}
+{"id": "bieu:85437030#1", "text": "- - Máy, thiết bị điện có chức năng phiên dịch hoặc từ điển"}
+{"id": "bieu:85437040#1", "text": "- - Máy tách bụi hoặc khử tĩnh điện trong quá trình chế tạo tấm mạch PCB/PWBs(1) hoặc PCAs(1); máy làm đóng rắn vật liệu bằng tia cực tím dùng trong sản xuất tấm mạch PCB/PWBs(1) hoặc PCAs(1)"}
+{"id": "bieu:85437050#1", "text": "- - Bộ khuếch đại vi sóng; máy ghi dữ liệu chuyến bay kỹ thuật số; đầu đọc điện tử di động hoạt động bằng pin để ghi và tái tạo văn bản, hình ảnh tĩnh hoặc tệp âm thanh (SEN)"}
+{"id": "bieu:85437060#1", "text": "- - Thiết bị xử lý tín hiệu kỹ thuật số có khả năng kết nối với mạng có dây hoặc không dây để trộn âm thanh; các sản phẩm được thiết kế đặc biệt để kết nối với thiết bị hoặc dụng cụ điện tín hoặc điện thoại hoặc với mạng điện tín hoặc điện thoại"}
+{"id": "bieu:85437090#1", "text": "- - Loại khác"}
+{"id": "bieu:854390#1", "text": "- Bộ phận:"}
+{"id": "bieu:85439010#1", "text": "- - Của hàng hóa thuộc phân nhóm 8543.10 hoặc 8543.20"}
+{"id": "bieu:85439020#1", "text": "- - Của hàng hóa thuộc phân nhóm 8543.30.20"}
+{"id": "bieu:85439030#1", "text": "- - Của hàng hóa thuộc phân nhóm 8543.70.30"}
+{"id": "bieu:85439040#1", "text": "- - Của hàng hóa thuộc phân nhóm 8543.70.40"}
+{"id": "bieu:85439090#1", "text": "- - Loại khác"}
+{"id": "bieu:8544#1", "text": "Dây điện, cáp điện (kể cả cáp đồng trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dẫn(*) có cách điện khác, đã hoặc chưa gắn với đầu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dẫn điện hoặc gắn với đầu nối"}
+{"id": "bieu:85441#1", "text": "- Dây đơn dạng cuộn:"}
+{"id": "bieu:854411#1", "text": "- - Bằng đồng:"}
+{"id": "bieu:85441120#1", "text": "- - - Có một lớp phủ ngoài hoặc bọc bằng giấy, vật liệu dệt hoặc poly(vinyl clorua)"}
+{"id": "bieu:85441130#1", "text": "- - - Có lớp phủ ngoài bằng dầu bóng (lacquer)"}
+{"id": "bieu:85441140#1", "text": "- - - Có lớp phủ ngoài bằng men tráng (enamel)"}
+{"id": "bieu:85441190#1", "text": "- - - Loại khác"}
+{"id": "bieu:854419#1", "text": "- - Loại khác"}
+{"id": "bieu:85441900#1", "text": "- - Loại khác"}
+{"id": "bieu:854420#1", "text": "- Cáp đồng trục và các dây dẫn điện đồng trục khác:"}
+{"id": "bieu:8544201#1", "text": "- - Cáp cách điện đã gắn với đầu nối, dùng cho điện áp không quá 66 kV:"}
+{"id": "bieu:85442011#1", "text": "- - - Cách điện bằng cao su hoặc plastic"}
+{"id": "bieu:85442019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8544202#1", "text": "- - Cáp cách điện chưa gắn với đầu nối, dùng cho điện áp không quá 66 kV:"}
+{"id": "bieu:85442021#1", "text": "- - - Cách điện bằng cao su hoặc plastic"}
+{"id": "bieu:85442029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8544203#1", "text": "- - Cáp cách điện đã gắn với đầu nối, dùng cho điện áp trên 66 kV:"}
+{"id": "bieu:85442031#1", "text": "- - - Cách điện bằng cao su hoặc plastic"}
+{"id": "bieu:85442039#1", "text": "- - - Loại khác"}
+{"id": "bieu:8544204#1", "text": "- - Cáp cách điện chưa gắn với đầu nối, dùng cho điện áp trên 66 kV:"}
+{"id": "bieu:85442041#1", "text": "- - - Cách điện bằng cao su hoặc plastic"}
+{"id": "bieu:85442049#1", "text": "- - - Loại khác"}
+{"id": "bieu:854430#1", "text": "- Bộ dây đánh lửa và bộ dây khác loại sử dụng cho xe, phương tiện bay hoặc tàu thuyền:"}
+{"id": "bieu:8544301#1", "text": "- - Bộ dây điện cho xe có động cơ:"}
+{"id": "bieu:8544301:td1#1", "text": "- - - Cách điện bằng cao su hoặc plastic:"}
+{"id": "bieu:85443012#1", "text": "- - - - Loại dùng cho xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.11"}
+{"id": "bieu:85443013#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8544301:td2#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85443014#1", "text": "- - - - Loại dùng cho xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.11"}
+{"id": "bieu:85443019#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8544309#1", "text": "- - Loại khác:"}
+{"id": "bieu:85443091#1", "text": "- - - Cách điện bằng cao su hoặc plastic"}
+{"id": "bieu:85443099#1", "text": "- - - Loại khác"}
+{"id": "bieu:85444#1", "text": "- Các vật dẫn điện khác(*), dùng cho điện áp không quá 1.000 V:"}
+{"id": "bieu:854442#1", "text": "- - Đã lắp với đầu nối điện:"}
+{"id": "bieu:8544421#1", "text": "- - - Dùng cho viễn thông, điện áp không quá 80 V:"}
+{"id": "bieu:85444211#1", "text": "- - - - Cáp điện thoại ngầm dưới biển; cáp điện báo ngầm dưới biển; cáp chuyển tiếp vô tuyến ngầm dưới biển"}
+{"id": "bieu:85444213#1", "text": "- - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85444219#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8544422#1", "text": "- - - Dùng cho viễn thông, điện áp trên 80 V nhưng không quá 1.000 V:"}
+{"id": "bieu:85444221#1", "text": "- - - - Cáp điện thoại ngầm dưới biển; cáp điện báo ngầm dưới biển; cáp chuyển tiếp vô tuyến ngầm dưới biển"}
+{"id": "bieu:85444223#1", "text": "- - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85444229#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8544423#1", "text": "- - - Cáp ắc qui:"}
+{"id": "bieu:8544423:td1#1", "text": "- - - - Cách điện bằng cao su hoặc plastic:"}
+{"id": "bieu:85444232#1", "text": "- - - - - Cho xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.11"}
+{"id": "bieu:85444233#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8544423:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85444234#1", "text": "- - - - - Cho xe thuộc nhóm 87.02, 87.03, 87.04 hoặc 87.11"}
+{"id": "bieu:85444239#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8544429#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85444291#1", "text": "- - - - Cáp dữ liệu dẹt có hai sợi hoặc hơn, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85444292#1", "text": "- - - - Cáp dữ liệu dẹt có hai sợi hoặc hơn, loại khác"}
+{"id": "bieu:85444294#1", "text": "- - - - Cáp điện cách điện bằng plastic, trong đó mỗi lõi có đường kính không quá 5 mm"}
+{"id": "bieu:85444295#1", "text": "- - - - Cáp điện cách điện bằng plastic, trong đó mỗi lõi có đường kính trên 5 mm nhưng không quá 19,5 mm"}
+{"id": "bieu:85444296#1", "text": "- - - - Cáp điện cách điện bằng plastic khác"}
+{"id": "bieu:85444297#1", "text": "- - - - Cáp điện cách điện bằng cao su hoặc giấy"}
+{"id": "bieu:85444299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:854449#1", "text": "- - Loại khác:"}
+{"id": "bieu:8544491#1", "text": "- - - Dùng cho viễn thông, điện áp không quá 80 V:"}
+{"id": "bieu:85444911#1", "text": "- - - - Cáp điện thoại ngầm dưới biển; cáp điện báo ngầm dưới biển; cáp chuyển tiếp vô tuyến ngầm dưới biển"}
+{"id": "bieu:85444913#1", "text": "- - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85444919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8544492#1", "text": "- - - Loại không dùng cho viễn thông, điện áp không quá 80 V:"}
+{"id": "bieu:85444921#1", "text": "- - - - Dây đơn có vỏ bọc (chống nhiễu) dùng trong sản xuất bó dây dẫn điện của ô tô"}
+{"id": "bieu:8544492:td1#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:85444922#1", "text": "- - - - - Cáp điện cách điện bằng plastic, trong đó mỗi lõi có đường kính không quá 19,5 mm"}
+{"id": "bieu:85444923#1", "text": "- - - - - Cáp điện cách điện bằng plastic khác"}
+{"id": "bieu:85444924#1", "text": "- - - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85444929#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:8544493#1", "text": "- - - Dùng cho viễn thông, điện áp trên 80 V nhưng không quá 1.000 V:"}
+{"id": "bieu:85444931#1", "text": "- - - - Cáp điện thoại ngầm dưới biển; cáp điện báo ngầm dưới biển; cáp chuyển tiếp vô tuyến ngầm dưới biển"}
+{"id": "bieu:85444932#1", "text": "- - - - Loại khác, cách điện bằng plastic"}
+{"id": "bieu:85444933#1", "text": "- - - - Loại khác, cách điện bằng cao su hoặc giấy"}
+{"id": "bieu:85444939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:8544494#1", "text": "- - - Loại không dùng cho viễn thông, điện áp trên 80 V nhưng không quá 1.000 V:"}
+{"id": "bieu:85444941#1", "text": "- - - - Cáp bọc cách điện bằng plastic"}
+{"id": "bieu:85444942#1", "text": "- - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85444949#1", "text": "- - - - Loại khác"}
+{"id": "bieu:854460#1", "text": "- Các vật dẫn điện khác(*), dùng cho điện áp trên 1000 V:"}
+{"id": "bieu:8544601#1", "text": "- - Dùng cho điện áp trên 1 kV nhưng không quá 36 kV:"}
+{"id": "bieu:85446011#1", "text": "- - - Cáp bọc cách điện bằng plastic, trong đó mỗi lõi có đường kính dưới 22,7 mm"}
+{"id": "bieu:85446012#1", "text": "- - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85446019#1", "text": "- - - Loại khác"}
+{"id": "bieu:8544602#1", "text": "- - Dùng cho điện áp trên 36 kV nhưng không quá 66 kV:"}
+{"id": "bieu:85446021#1", "text": "- - - Cáp bọc cách điện bằng plastic, trong đó mỗi lõi có đường kính dưới 22,7 mm"}
+{"id": "bieu:85446022#1", "text": "- - - Loại khác, cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85446029#1", "text": "- - - Loại khác"}
+{"id": "bieu:8544603#1", "text": "- - Dùng cho điện áp trên 66 kV:"}
+{"id": "bieu:85446031#1", "text": "- - - Cách điện bằng cao su, plastic hoặc giấy"}
+{"id": "bieu:85446039#1", "text": "- - - Loại khác"}
+{"id": "bieu:854470#1", "text": "- Cáp sợi quang:"}
+{"id": "bieu:85447010#1", "text": "- - Cáp điện thoại ngầm dưới biển; cáp điện báo ngầm dưới biển; cáp chuyển tiếp vô tuyến ngầm dưới biển"}
+{"id": "bieu:85447090#1", "text": "- - Loại khác"}
+{"id": "bieu:8545#1", "text": "Điện cực than, chổi than, carbon cho chế tạo bóng đèn, carbon cho chế tạo pin, ắc qui và các sản phẩm khác làm bằng graphit hoặc carbon khác, có hoặc không có thành phần kim loại, dùng cho kỹ thuật điện"}
+{"id": "bieu:85451#1", "text": "- Điện cực:"}
+{"id": "bieu:854511#1", "text": "- - Dùng cho lò nung, luyện"}
+{"id": "bieu:85451100#1", "text": "- - Dùng cho lò nung, luyện"}
+{"id": "bieu:854519#1", "text": "- - Loại khác"}
+{"id": "bieu:85451900#1", "text": "- - Loại khác"}
+{"id": "bieu:854520#1", "text": "- Chổi than"}
+{"id": "bieu:85452000#1", "text": "- Chổi than"}
+{"id": "bieu:854590#1", "text": "- Loại khác"}
+{"id": "bieu:85459000#1", "text": "- Loại khác"}
+{"id": "bieu:8546#1", "text": "Vật cách điện làm bằng vật liệu bất kỳ"}
+{"id": "bieu:854610#1", "text": "- Bằng thuỷ tinh"}
+{"id": "bieu:85461000#1", "text": "- Bằng thuỷ tinh"}
+{"id": "bieu:854620#1", "text": "- Bằng gốm, sứ:"}
+{"id": "bieu:85462010#1", "text": "- - Cách điện xuyên của máy biến điện (máy biến áp và máy biến dòng) và cách điện của thiết bị ngắt mạch"}
+{"id": "bieu:85462090#1", "text": "- - Loại khác"}
+{"id": "bieu:854690#1", "text": "- Loại khác"}
+{"id": "bieu:85469000#1", "text": "- Loại khác"}
+{"id": "bieu:8547#1", "text": "Phụ kiện cách điện dùng cho máy điện, dụng cụ điện hoặc thiết bị điện, được làm hoàn toàn bằng vật liệu cách điện trừ một số phụ kiện thứ yếu bằng kim loại (ví dụ, phần ống có ren) đã làm sẵn khi đúc chủ yếu để lắp, trừ cách điện thuộc nhóm 85.46; ống dẫn dây điện và các khớp nối của chúng, bằng kim loại cơ bản được lót lớp vật liệu cách điện"}
+{"id": "bieu:854710#1", "text": "- Phụ kiện cách điện bằng gốm sứ"}
+{"id": "bieu:85471000#1", "text": "- Phụ kiện cách điện bằng gốm sứ"}
+{"id": "bieu:854720#1", "text": "- Phụ kiện cách điện bằng plastic"}
+{"id": "bieu:85472000#1", "text": "- Phụ kiện cách điện bằng plastic"}
+{"id": "bieu:854790#1", "text": "- Loại khác:"}
+{"id": "bieu:85479010#1", "text": "- - Ống dẫn dây điện và các khớp nối của chúng, làm bằng kim loại cơ bản được lót bằng vật liệu cách điện"}
+{"id": "bieu:85479090#1", "text": "- - Loại khác"}
+{"id": "bieu:8548#1", "text": "Các bộ phận điện của máy móc hoặc thiết bị, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này"}
+{"id": "bieu:854800#1", "text": "Các bộ phận điện của máy móc hoặc thiết bị, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này"}
+{"id": "bieu:85480000#1", "text": "Các bộ phận điện của máy móc hoặc thiết bị, chưa được chi tiết hoặc ghi ở nơi khác trong Chương này"}
+{"id": "bieu:8549#1", "text": "Phế liệu và phế thải điện và điện tử"}
+{"id": "bieu:85491#1", "text": "- Phế liệu và phế thải của các loại pin, bộ pin và ắc qui điện; các loại pin, bộ pin và ắc qui điện đã sử dụng hết:"}
+{"id": "bieu:854911#1", "text": "- - Phế liệu và phế thải của ắc qui axit chì; ắc qui axit chì đã sử dụng hết:"}
+{"id": "bieu:8549111#1", "text": "- - - Phế thải pin, ắc qui axit chì, đã hoặc chưa tháo dung dịch axit:"}
+{"id": "bieu:85491111#1", "text": "- - - - Của loại dùng cho máy bay"}
+{"id": "bieu:85491112#1", "text": "- - - - Loại khác, của phân nhóm 8507.10.92, 8507.10.95, 8507.20.94 hoặc 8507.20.95"}
+{"id": "bieu:85491119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:85491120#1", "text": "- - - Phế liệu và phế thải chủ yếu chứa sắt"}
+{"id": "bieu:85491130#1", "text": "- - - Phế liệu và phế thải chủ yếu chứa đồng"}
+{"id": "bieu:8549119#1", "text": "- - - Loại khác:"}
+{"id": "bieu:85491191#1", "text": "- - - - Của loại dùng cho máy bay"}
+{"id": "bieu:85491192#1", "text": "- - - - Loại khác, của phân nhóm 8507.10.92, 8507.10.95, 8507.20.94 hoặc 8507.20.95"}
+{"id": "bieu:85491199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:854912#1", "text": "- - Loại khác, có chứa chì, cađimi hoặc thủy ngân:"}
+{"id": "bieu:85491210#1", "text": "- - - Của pin và bộ pin"}
+{"id": "bieu:85491220#1", "text": "- - - Của ắc qui điện loại dùng cho máy bay"}
+{"id": "bieu:85491290#1", "text": "- - - Loại khác"}
+{"id": "bieu:854913#1", "text": "- - Được phân loại theo loại hóa chất và không chứa chì, cađimi hoặc thủy ngân:"}
+{"id": "bieu:85491310#1", "text": "- - - Của pin và bộ pin"}
+{"id": "bieu:85491320#1", "text": "- - - Của ắc qui điện loại dùng cho máy bay"}
+{"id": "bieu:85491390#1", "text": "- - - Loại khác"}
+{"id": "bieu:854914#1", "text": "- - Chưa được phân loại và không chứa chì, cađimi hoặc thủy ngân:"}
+{"id": "bieu:85491410#1", "text": "- - - Của pin và bộ pin"}
+{"id": "bieu:85491420#1", "text": "- - - Của ắc qui điện loại dùng cho máy bay"}
+{"id": "bieu:85491490#1", "text": "- - - Loại khác"}
+{"id": "bieu:854919#1", "text": "- - Loại khác:"}
+{"id": "bieu:85491910#1", "text": "- - - Của pin và bộ pin"}
+{"id": "bieu:85491920#1", "text": "- - - Của ắc qui điện loại dùng cho máy bay"}
+{"id": "bieu:85491990#1", "text": "- - - Loại khác"}
+{"id": "bieu:85492#1", "text": "- Loại được sử dụng chủ yếu để thu hồi kim loại quý:"}
+{"id": "bieu:854921#1", "text": "- - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cađimi, thủy ngân, chì hoặc polychlorinated biphenyls (PCB)"}
+{"id": "bieu:85492100#1", "text": "- - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cađimi, thủy ngân, chì hoặc polychlorinated biphenyls (PCB)"}
+{"id": "bieu:854929#1", "text": "- - Loại khác"}
+{"id": "bieu:85492900#1", "text": "- - Loại khác"}
+{"id": "bieu:85493#1", "text": "- Các cụm điện và điện tử đã lắp ráp và tấm mạch in khác:"}
+{"id": "bieu:854931#1", "text": "- - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cadmium, thủy ngân, chì hoặc polychlorinated biphenyls (PCB)"}
+{"id": "bieu:85493100#1", "text": "- - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cadmium, thủy ngân, chì hoặc polychlorinated biphenyls (PCB)"}
+{"id": "bieu:854939#1", "text": "- - Loại khác"}
+{"id": "bieu:85493900#1", "text": "- - Loại khác"}
+{"id": "bieu:85499#1", "text": "- Loại khác:"}
+{"id": "bieu:854991#1", "text": "- - Chứa pin, bộ pin, ắc qui điện, công tắc thủy ngân, thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác, hoặc các thành phần điện hoặc điện tử có chứa cadmium, thủy ngân, chì hoặc polychlorinated biphenyls (PCB):"}
+{"id": "bieu:85499110#1", "text": "- - - Thủy tinh từ ống tia ca-tốt hoặc thủy tinh hoạt hóa khác"}
+{"id": "bieu:85499190#1", "text": "- - - Loại khác"}
+{"id": "bieu:854999#1", "text": "- - Loại khác"}
+{"id": "bieu:85499900#1", "text": "- - Loại khác"}
